@@ -32,3 +32,5 @@
       remove      app/assets/javascripts/foo.coffee
       invoke    scss
       remove      app/assets/stylesheets/foo.scss``
+  
+ So the controller was destroyed.
