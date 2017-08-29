@@ -1,3 +1,4 @@
+##Section 1
 ### 1) Confirm that Bitbucket renders the Markdown for the README in Listing 3.3 as HTML. 
 
 
@@ -6,3 +7,25 @@
 ### 2) By visiting the root route on the production server, verify that the deployment to Heroku succeeded. 
 
  A: Work fine. https://intense-castle-20534.herokuapp.com
+
+## Section 2
+### 1) Generate a controller called Foo with actions bar and baz. 
+ A: I have generate the controller by the comand and now can acces the pages http://localhost:3000/foo/bar and http://localhost:3000/foo/baz
+###2) By applying the techniques described in Box 3.1, destroy the Foo controller and its associated actions. 
+ A: I run the command and the output was       remove  app/controllers/foo_controller.rb
+       route  get 'foo/baz'
+       route  get 'foo/bar'
+      invoke  erb
+      remove    app/views/foo
+      remove    app/views/foo/bar.html.erb
+      remove    app/views/foo/baz.html.erb
+      invoke  test_unit
+      remove    test/controllers/foo_controller_test.rb
+      invoke  helper
+      remove    app/helpers/foo_helper.rb
+      invoke    test_unit
+      invoke  assets
+      invoke    coffee
+      remove      app/assets/javascripts/foo.coffee
+      invoke    scss
+      remove      app/assets/stylesheets/foo.scss
