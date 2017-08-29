@@ -45,3 +45,15 @@
   
   A: Work fine i make all the changes, include the page of contact, the route, and test and now have 8 asserions.
 
+## Section 4
+
+### 1) Adding the root route in Listing 3.41 leads to the creation of a Rails helper called root_url (in analogy with helpers like static_pages_home_url). By filling in the code marked FILL_IN in Listing 3.42, write a test for the root route. 
+
+  A:  Work fine the change taht i make was: 
+
+   test "should get root" do
+    get static_pages_home_url
+    assert_response :success
+  end
+
+### 2) 
