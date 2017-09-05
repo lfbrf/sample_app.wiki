@@ -56,7 +56,38 @@ It's a palindrome!
 => "onomatopeia"  
 >> puts "It's a palindrome!" if s == s.reverse  
 => nil  
-
+  #Section 3
+## 1) By replacing FILL_IN with the appropriate comparison test shown in Listing 4.10, define a method for testing palindromes. Hint: Use the comparison shown in Listing 4.9.  
+>> def palindrome_tester(s)  
+>> if s == s.reverse  
+>> puts "It`s a palindrome!"  
+>> else  
+?> puts "It`s not a palindorme"  
+>> end  
+>> end  
+=> :palindrome_tester  
+>> puts palindrome_tester("racecar")  
+It`s a palindrome!  
+=> nil  
+>> puts palindrome_tester("carrace")  
+It`s not a palindorme  
+=> nil  
+>>  
+## 2) By running your palindrome tester on “racecar” and “onomatopoeia”, confirm that the first is a palindrome and the second isn’t.  
+>> puts palindrome_tester("racecar")  
+It`s a palindrome!  
+=> nil  
+>> puts palindrome_tester("onomatopeia")  
+It`s not a palindorme  
+=> nil  
+>>   
+## 3) By calling the nil? method on palindrome_tester("racecar"), confirm that its return value is nil (i.e., calling nil? on the result of the method should return true). This is because the code in Listing 4.10 prints its responses instead of returning them.
+A: Return true.  
+>> puts palindrome_tester("racecar").nil?  
+It`s a palindrome!  
+true  
+=> nil  
+>>   
 
 
 
