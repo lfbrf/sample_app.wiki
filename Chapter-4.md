@@ -19,4 +19,11 @@ Los Angeles, CA
 Los Angeles,	CA  
 => nil  
   
-What is the result if you replace double quotes with single quotes in the previous exercise? 
+## 4) What is the result if you replace double quotes with single quotes in the previous exercise? 
+  A: As we can see don`t work the tab scape.  
+>> puts 'Los Angeles' + ',' + '\tCA'  
+Los Angeles,\tCA  
+=> nil  
+>>  
+
+
