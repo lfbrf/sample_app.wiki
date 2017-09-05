@@ -1,4 +1,4 @@
-# Chapter 4  
+# Section 1
   ## 1) Assign variables city and state to your current city and state of residence. (If residing outside the U.S., substitute the analogous quantities.)  
    A: Work fine as we can see   
 >> City = "Guarapuava"  
@@ -24,6 +24,18 @@ Los Angeles,	CA
 >> puts 'Los Angeles' + ',' + '\tCA'  
 Los Angeles,\tCA  
 => nil  
->>  
+>>    
+# Section 2  
+What is the length of the string “racecar”?  
+  7.  
+>> "racecar".length
+=> 7
+
+Confirm using the reverse method that the string in the previous exercise is the same when its letters are reversed.  
+Assign the string “racecar” to the variable s. Confirm using the comparison operator == that s and s.reverse are equal.  
+What is the result of running the code shown in Listing 4.9? How does it change if you reassign the variable s to the string “onomatopoeia”? Hint: Use up-arrow to retrieve and edit previous commands 
+
+
+
 
 
