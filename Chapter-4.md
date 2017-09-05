@@ -47,7 +47,15 @@ It's a equal!
 >>   
 
 ## 4) What is the result of running the code shown in Listing 4.9? How does it change if you reassign the variable s to the string “onomatopoeia”? Hint: Use up-arrow to retrieve and edit previous commands.
-
+  A: First the result was:  
+>> puts "It's a palindrome!" if s == s.reverse  
+It's a palindrome!  
+=> nil  
+  Second the result was:
+>> s = "onomatopeia"  
+=> "onomatopeia"  
+>> puts "It's a palindrome!" if s == s.reverse  
+=> nil  
 
 
 
