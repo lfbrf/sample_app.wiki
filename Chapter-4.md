@@ -56,7 +56,7 @@ It's a palindrome!
 => "onomatopeia"  
 >> puts "It's a palindrome!" if s == s.reverse  
 => nil  
-  #Section 3
+# Section 3
 ## 1) By replacing FILL_IN with the appropriate comparison test shown in Listing 4.10, define a method for testing palindromes. Hint: Use the comparison shown in Listing 4.9.  
 >> def palindrome_tester(s)  
 >> if s == s.reverse  
@@ -88,6 +88,16 @@ It`s a palindrome!
 true  
 => nil  
 >>   
+# Section 4
+## 1) Assign a to be to the result of splitting the string “A man, a plan, a canal, Panama” on comma-space.  
+>> a = "A man, a plan, a canal, Panama".split(' ')  
+=> ["A", "man,", "a", "plan,", "a", "canal,", "Panama"]  
+>> a.third  
+=> "a"  
+## 2) Assign s to the string resulting from joining a on nothing.  
+
+## 2) Split s on whitespace and rejoin on nothing. Use the palindrome test from Listing 4.10 to confirm that the resulting string s is not a palindrome by the current definition. Using the downcase method, show that s.downcase is a palindrome.  
+## 3) What is the result of selecting element 7 from the range of letters a through z? What about the same range reversed? Hint: In both cases you will have to convert the range to an array.  
 
 
 
