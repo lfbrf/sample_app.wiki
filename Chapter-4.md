@@ -109,6 +109,29 @@ true
 => "g"  
 >> x[6].reverse  
 => "g"  
-
+# Section 5
+## 1) Using the range 0..16, print out the first 17 powers of 2.  
+>> (0..16).each { |i| puts 2 * i }  
+0  
+2  
+4  
+6  
+8  
+10  
+12  
+14  
+16  
+18  
+20  
+22  
+24  
+26  
+28   
+30  
+32  
+=> 0..16  
+## 2) Define a method called yeller that takes in an array of characters and returns a string with an ALLCAPS version of the input. Verify that yeller([’o’, ’l’, ’d’]) returns "OLD". Hint: Combine map, upcase, and join.  
+## 3) Define a method called random_subdomain that returns a randomly generated string of eight letters.  
+## 4) By replacing the question marks in Listing 4.12 with the appropriate methods, combine split, shuffle, and join to write a function that shuffles the letters in a given string.   
 
 
