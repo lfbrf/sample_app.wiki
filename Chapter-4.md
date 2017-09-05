@@ -95,11 +95,20 @@ true
 >> a.third  
 => "a"  
 ## 2) Assign s to the string resulting from joining a on nothing.   
->> a = "A man, a plan, a canal, Panama".split('/s')  
-=> ["A man, a plan, a canal, Panama"]  
+=> ["A", "man,", "a", "plan,", "a", "canal,", "Panama"]  
+>> s.join  
+=> "Aman,aplan,acanal,Panama"  
 ## 3) Split s on whitespace and rejoin on nothing. Use the palindrome test from Listing 4.10 to confirm that the resulting string s is not a palindrome by the current definition. Using the downcase method, show that s.downcase is a palindrome.  
+=> ["A", "man,", "a", "plan,", "a", "canal,", "Panama"]  
+>> s.join  
+=> "Aman,aplan,acanal,Panama"  
 ## 4) What is the result of selecting element 7 from the range of letters a through z? What about the same range reversed? Hint: In both cases you will have to convert the range to an array.  
-
+>> x = ('a'..'z').to_a  
+=> ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m", "n", "o", "p", "q", "r", "s", "t", "u", "v", "w", "x", "y", "z"]  
+>> x[6]  
+=> "g"  
+>> x[6].reverse  
+=> "g"  
 
 
 
