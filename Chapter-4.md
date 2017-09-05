@@ -26,13 +26,18 @@ Los Angeles,\tCA
 => nil  
 >>    
 # Section 2  
-What is the length of the string “racecar”?  
+## 1) What is the length of the string “racecar”?  
   7.  
 >> "racecar".length
 => 7
 
-Confirm using the reverse method that the string in the previous exercise is the same when its letters are reversed.  
-Assign the string “racecar” to the variable s. Confirm using the comparison operator == that s and s.reverse are equal.  
+## 2) Confirm using the reverse method that the string in the previous exercise is the same when its letters are reversed.  
+  A: Yes, it`s the same.  
+>> "racecar".reverse  
+=> "racecar"  
+>> "racecar".length  
+=> 7  
+## 3) Assign the string “racecar” to the variable s. Confirm using the comparison operator == that s and s.reverse are equal.  
 What is the result of running the code shown in Listing 4.9? How does it change if you reassign the variable s to the string “onomatopoeia”? Hint: Use up-arrow to retrieve and edit previous commands 
 
 
