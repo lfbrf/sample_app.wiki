@@ -131,7 +131,20 @@ true
 32  
 => 0..16  
 ## 2) Define a method called yeller that takes in an array of characters and returns a string with an ALLCAPS version of the input. Verify that yeller([’o’, ’l’, ’d’]) returns "OLD". Hint: Combine map, upcase, and join.  
-## 3) Define a method called random_subdomain that returns a randomly generated string of eight letters.  
+## 3) Define a method called random_subdomain that returns a randomly generated string of eight letters. 
+>> def random_subdomain  
+>> (0...8).map { (65 + rand(26)).chr }.join  
+>> end  
+=> :random_subdomain  
+>> random_subdomain  
+=> "JFZAXYBJ"  
 ## 4) By replacing the question marks in Listing 4.12 with the appropriate methods, combine split, shuffle, and join to write a function that shuffles the letters in a given string.   
+>> var = ('a'..'z').to_a  
+=> ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m", "n", "o", "p", "q", "r", "s", "t", "u", "v", "w", "x", "y", "z"]  
+>> var = var.shuffle  
+=> ["c", "b", "a", "z", "q", "v", "w", "j", "n", "o", "y", "p", "x", "d", "t", "l", "e", "m", "g", "k", "h", "i", "s", "r", "f", "u"]  
+>> var = var.join  
+=> "cbazqvwjnoypxdtlemgkhisrfu"  
+
 
 
