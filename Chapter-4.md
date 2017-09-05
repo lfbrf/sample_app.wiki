@@ -38,7 +38,16 @@ Los Angeles,\tCA
 >> "racecar".length  
 => 7  
 ## 3) Assign the string “racecar” to the variable s. Confirm using the comparison operator == that s and s.reverse are equal.  
-What is the result of running the code shown in Listing 4.9? How does it change if you reassign the variable s to the string “onomatopoeia”? Hint: Use up-arrow to retrieve and edit previous commands 
+  A: It`s equal.
+>> s = "racecar"  
+=> "racecar"  
+>> puts "It's a equal!" if s == s.reverse  
+It's a equal!  
+=> nil  
+>>   
+
+## 4) What is the result of running the code shown in Listing 4.9? How does it change if you reassign the variable s to the string “onomatopoeia”? Hint: Use up-arrow to retrieve and edit previous commands.
+
 
 
 
