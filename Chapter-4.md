@@ -152,22 +152,7 @@ true
     hash.each do |key, value|  
     puts "'#{key}' in Spanish is '#{value}'."  
     end  
-## 2) Create three hashes called person1, person2, and person3, with first and last names under the keys :first and :last. Then create a params hash so that params[:father] is person1, params[:mother] is person2, and params[:child] is person3. Verify that, for example, params[:father][:first] has the right value.  
-    person1 = {:first => "Hank", :last => "Moody"}    
-    => {:first=>"Hank", :last=>"Moody"}   
-    person2 = {:first => "Gemma", :last => "Teller"}   
-    => {:first=>"Gemma", :last=>"Teller"}  
-    person3 = {:first => "Elliot", :last => "Alderson"}  
-    => {:first=>"Elliot", :last=>"Alderson"}  
-    params = {:father => person1, :mother => person2, :child => person3}  
-    => {:father=>{:first=>"Hank", :last=>"Moody"}, :mother=>{:first=>"Gemma", :last=>"Teller"},
-{:first=>"Elliot", :last=>"Alderson"}}  
-    params[:father][:first]  
-    => "Hank"  
-## 3) Define a hash with symbol keys corresponding to name, email, and a “password digest”, and values equal to your name, your email address, and a random string of 16 lower-case letters.  
-  
-    user = { :name => "Dexter", :email => "dexter@lamorgue.com", :password_digest => (('a'..'z').to_a.shuffle)[0..15].join }  
-    => {:name=>"Dexter", :email=>"dexter@lamorgue.com", :password_digest=>"uzcdxlfimqaprost"}  
+ 
 ## 4) - Find an online version of the Ruby API and read about the Hash method merge. What is the value of the following expression?  
     { "a" => 100, "b" => 200 }.merge({ "b" => 300 })
     {"a" => 100, "b" => 300}
