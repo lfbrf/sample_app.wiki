@@ -157,5 +157,16 @@ true
     { "a" => 100, "b" => 200 }.merge({ "b" => 300 })
     {"a" => 100, "b" => 300}
 
+# Section 6  
+1) What is the literal constructor for the range of integers from 1 to 10?  
+
+    literal_cnstrct_range = (1..10)  
+    => 1..10  
+2) What is the constructor using the Range class and the new method? Hint: new takes two arguments in this context.
+    range = Range.new(1,10)  
+    => 1..10  
+3 - Confirm using the == operator that the literal and named constructors from the previous two exercises are identical.  
+    literal_cnstrct_range == range  
+    => true  
 
 
