@@ -146,7 +146,7 @@ true
 >> var = var.join  
 => "cbazqvwjnoypxdtlemgkhisrfu"  
 
-# Section 5
+# Section 6   
 ## 1) Define a hash with the keys ’one’, ’two’, and ’three’, and the values ’uno’, ’dos’, and ’tres’. Iterate over the hash, and for each key/value pair print out "’#{key}’ in Spanish is ’#{value}’".  
     hash = {one: "uno", two: "dos", three: "tres"}  
     hash.each do |key, value|  
@@ -157,16 +157,51 @@ true
     { "a" => 100, "b" => 200 }.merge({ "b" => 300 })
     {"a" => 100, "b" => 300}
 
-# Section 6  
-1) What is the literal constructor for the range of integers from 1 to 10?  
+# Section 7  
+## 1) What is the literal constructor for the range of integers from 1 to 10?  
 
     literal_cnstrct_range = (1..10)  
     => 1..10  
-2) What is the constructor using the Range class and the new method? Hint: new takes two arguments in this context.
+## 2) What is the constructor using the Range class and the new method? Hint: new takes two arguments in this context.
     range = Range.new(1,10)  
     => 1..10  
-3 - Confirm using the == operator that the literal and named constructors from the previous two exercises are identical.  
+## 3) - Confirm using the == operator that the literal and named constructors from the previous two exercises are identical.  
     literal_cnstrct_range == range  
     => true  
+# Section 8
+## 1) What is the class hierarchy for a range? For a hash? For a symbol?
+    Range [Class > Module > Object > BasicObject]  
+    hash [Integer > Numeric > Object > BasicObject]  
+    symbol [Class > Module > Object > BasicObject]  
+## 2)Confirm that the method shown in Listing 4.15 works even if we replace self.reverse with just reverse.  
+   A: It's ok.
+    >> class Word < String  
+    >> def palindrome?  
+    >> self == reverse  
+    >> end  
+    >> end  
+    => :palindrome?  
+    >> s = Word.new("ovo")  
+    => "ovo"  
+    >> s.palindrome?  
+    => true  
+# Section 9
+## 1)Verify that “racecar” is a palindrome and “onomatopoeia” is not. What about the name of the South Indian language “Malayalam”? Hint: Downcase it first.   
+    ?> class String  
+    >> def palindrome?  
+    >> self == reverse  
+    >> end  
+    >> end  
+    => :palindrome?  
+    >> "racecar".palindrome?  
+    => true  
+    >> "onomatopoeia".palindrome?  
+    => false  
+    >> "Malayalam".downcase.palindrome?  
+    => true  
+## 2) Using Listing 4.16 as a guide, add a shuffle method to the String class. Hint: Refer to Listing 4.12. Verify that Listing 4.16 works even if you remove self.
+    self.split('').shuffle.join  
+
+
 
 
