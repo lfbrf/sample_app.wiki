@@ -240,9 +240,9 @@ true
     end  
 ## 3)Verify that full_name.split is the same as alphabetical_name.split(’, ’).reverse.  
     >> example.full_name.split  
-    => ["Robson", "Barbosa"]  
+    => ["Luiz", "Ribeiro"]  
     >> example.alphabetical_name.split(', ').reverse  
-    => ["Robson", "Barbosa"]  
+    => ["Luiz", "Ribeiro"]  
     >> example.full_name.split == example.alphabetical_name.split(', ').reverse  
     => true  
 
