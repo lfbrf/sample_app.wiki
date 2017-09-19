@@ -54,9 +54,9 @@ footer {
 # Section 6
 ### 1) Update the layout links to use the helf route from Listing 5.29. 
 	A:Ok i make all changes:   
-Routes:
-get  '/help',    to: 'static_pages#help', as: 'helf'
-Test:
+Routes:  
+get  '/help',    to: 'static_pages#help', as: 'helf'  
+Test:  
 test "should get helf" do
 get helf_path
 Links:
@@ -66,16 +66,17 @@ Links:
 # Section 7   
 ### 1)In the footer partial, change about_path to contact_path and verify that the tests catch the error. 
 	A:Yes the normal test and the integration detect the error.
-It’s convenient to use the full_title helper in the tests by including the Application helper into the test helper, as shown in Listing 5.35. We can then test for the right title using code like Listing 5.36. This is brittle, though, because now any typo in the base title (such as “Ruby on Rails Tutoial”) won’t be caught by the test suite. Fix this problem by writing a direct test of the full_title helper, which involves creating a file to test the application helper and then filling in the code indicated with FILL_IN in Listing 5.37. (Listing 5.37 uses assert_equal <expected>, <actual>, which verifies that the expected result matches the actual value when compared with the == operator.) 
-Ok i make the changes.
-Per Table 5.1, change the route in Listing 5.41 to use signup_path instead of users_new_url. 
-Ok i make the changes: get signup_path
-The route in the previous exercise doesn’t yet exist, so confirm that the tests are now red. (This is intended to help us get comfortable with the red/green flow of Test Driven Development (TDD, Box 3.3); we’ll get the tests back to green in Section 5.4.2.) 
-Ok i have adde the route  get  '/signup',  to: 'users#new' nad work fine.
-
-	If you didn’t solve the exercise in Section 5.4.1.1, change the test in Listing 5.41 to use the named route signup_path. Because of the route defined in Listing 5.43, this test should initially be green. 
-	I have make the execrcise, and the test was green.
-In order to verify the correctness of the test in the previous exercise, comment out the signup route to get to red, then uncomment to get to green. 
-When i comented the line the errors occur.
-In the integration test from Listing 5.32, add code to visit the signup page using the get method and verify that the resulting page title is correct. Hint: Use the full_title helper as in Listing 5.36. 
-Ok i make the changes.
+### 2)It’s convenient to use the full_title helper in the tests by including the Application helper into the test helper, as shown in Listing 5.35. We can then test for the right title using code like Listing 5.36. This is brittle, though, because now any typo in the base title (such as “Ruby on Rails Tutoial”) won’t be caught by the test suite. Fix this problem by writing a direct test of the full_title helper, which involves creating a file to test the application helper and then filling in the code indicated with FILL_IN in Listing 5.37. (Listing 5.37 uses assert_equal <expected>, <actual>, which verifies that the expected result matches the actual value when compared with the == operator.)   
+        A:Ok i make the changes.
+# Section 8
+### 1) Per Table 5.1, change the route in Listing 5.41 to use signup_path instead of users_new_url.   
+        A: Ok i make the changes: get signup_path
+### 2) The route in the previous exercise doesn’t yet exist, so confirm that the tests are now red. (This is intended to help us get comfortable with the red/green flow of Test Driven Development (TDD, Box 3.3); we’ll get the tests back to green in Section 5.4.2.) 
+        A: Ok i have adde the route  get  '/signup',  to: 'users#new' nad work fine.   
+# Section 9
+### 1) If you didn’t solve the exercise in Section 5.4.1.1, change the test in Listing 5.41 to use the named route signup_path. Because of the route defined in Listing 5.43, this test should initially be green.   
+	A: I have make the execrcise, and the test was green.
+### 2) In order to verify the correctness of the test in the previous exercise, comment out the signup route to get to red, then uncomment to get to green.  
+        A: When i comented the line the errors occur.
+### 3) In the integration test from Listing 5.32, add code to visit the signup page using the get method and verify that the resulting page title is correct. Hint: Use the full_title helper as in Listing 5.36. 
+        A: Ok i make the changes.
