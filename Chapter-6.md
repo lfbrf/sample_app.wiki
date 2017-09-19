@@ -29,3 +29,13 @@
     => ActiveSupport::TimeWithZone  
     >> user.updated_at.class  
     => ActiveSupport::TimeWithZone  
+# Section 4   
+### 1) Find the user by name. Confirm that find_by_name works as well. (You will often encounter this older style of find_by in legacy Rails applications.)   
+>> User.find_by(name: "Michael Hartl")  
+  User Load (0.4ms)  SELECT  "users".* FROM "users" WHERE "users"."name" = ? LIMIT ?  [["name", "Michael Hartl"], ["LIMIT", 1]]  
+=> #<User id: 1, name: "Michael Hartl", email: "mhartl@example.com", created_at: "2017-09-19 19:21:50", updated_at: "2017-09-19 19:21:50">  
+>>   
+  
+### 2) For most practical purposes, User.all acts like an array, but confirm that in fact it’s of class User::ActiveRecord_Relation.  
+### 3) Confirm that you can find the length of User.all by passing it the length method (Section 4.2.3). Ruby’s ability to manipulate objects based on how they act rather than on their formal class type is called duck typing, based on the aphorism that “If it looks like a duck, and it quacks like a duck, it’s probably a duck.”   
+
