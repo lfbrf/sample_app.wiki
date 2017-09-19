@@ -44,3 +44,32 @@
     User Load (0.6ms)  SELECT "users".* FROM "users"  
     => 2  
     >>   
+# Section 5
+### 1) Update the user’s name using assignment and a call to save.  
+    >> user.update_attribute(:name, "El Duderino")  
+    (0.2ms)  begin transaction  
+     SQL (0.7ms)  UPDATE "users" SET "name" = ?, "updated_at" = ? WHERE "users"."id" = ?  [["name", "El Duderino"],          ["updated_at", "2017-09-19 19:33:19.081045"], ["id", 1]]  
+    (59.8ms)  commit transaction  
+    => true  
+    >> user.name  
+    => "El Duderino"   
+    >>    
+### 2) Update the user’s email address using a call to update_attributes.  
+    >> user.update_attribute(:email, "luizfelipebasile@gmail.com")  
+    (0.3ms)  begin transaction  
+    SQL (0.8ms)  UPDATE "users" SET "email" = ?, "updated_at" = ? WHERE "users"."id" = ?  [["email",    "luizfelipebasile@gmail.com"], ["updated_at", "2017-09-19 19:34:55.844254"], ["id", 1]]  
+    (52.9ms)  commit transaction  
+    => true  
+    >> user.email  
+    => "luizfelipebasile@gmail.com"  
+    >>   
+### 3) Confirm that you can change the magic columns directly by updating the created_at column using assignment and a save. Use the value 1.year.ago, which is a Rails way to create a timestamp one year before the present time.  
+    >> user.update_attribute(:created_at, "2016-05-23 19:05:58")  
+    (0.2ms)  begin transaction  
+    SQL (0.7ms)  UPDATE "users" SET "created_at" = ?, "updated_at" = ? WHERE "users"."id" = ?  [["created_at",  "2016-05-23 19:05:58"], ["updated_at", "2017-09-19 19:37:48.461184"], ["id", 1]]  
+    (53.1ms)  commit transaction  
+    => true  
+    >> user.created_at  
+    => Mon, 23 May 2016 19:05:58 UTC +00:00  
+    >>   
+ 
