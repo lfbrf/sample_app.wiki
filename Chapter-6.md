@@ -37,5 +37,10 @@
 >>   
   
 ### 2) For most practical purposes, User.all acts like an array, but confirm that in fact it’s of class User::ActiveRecord_Relation.  
-### 3) Confirm that you can find the length of User.all by passing it the length method (Section 4.2.3). Ruby’s ability to manipulate objects based on how they act rather than on their formal class type is called duck typing, based on the aphorism that “If it looks like a duck, and it quacks like a duck, it’s probably a duck.”   
-
+   >> controller.class.superclass.superclass.superclass.superclass  
+   => AbstractController::Base  
+### 3) Confirm that you can find the length of User.all by passing it the length method (Section 4.2.3). Ruby’s ability to manipulate objects based on how they act rather than on their formal class type is called duck typing, based on the aphorism that “If it looks like a duck, and it quacks like a duck, it’s probably a duck.”    
+    >> User.all.length  
+    User Load (0.6ms)  SELECT "users".* FROM "users"  
+    => 2  
+    >>   
