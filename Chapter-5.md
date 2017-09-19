@@ -60,10 +60,11 @@ Test:
 test "should get helf" do
 get helf_path
 Links:
-<li><%= link_to "Helf",    helf_path %></li>
+<li><%= link_to "Helf",    helf_path %></li>  
 ### 2) Revert the changes using Undo. 
-        A:Ok i back the changes.
-### 3)In the footer partial, change about_path to contact_path and verify that the tests catch the error. 
+        A:Ok i back the changes.  
+#Section 7
+### 1)In the footer partial, change about_path to contact_path and verify that the tests catch the error. 
 	A:Yes the normal test and the integration detect the error.
 It’s convenient to use the full_title helper in the tests by including the Application helper into the test helper, as shown in Listing 5.35. We can then test for the right title using code like Listing 5.36. This is brittle, though, because now any typo in the base title (such as “Ruby on Rails Tutoial”) won’t be caught by the test suite. Fix this problem by writing a direct test of the full_title helper, which involves creating a file to test the application helper and then filling in the code indicated with FILL_IN in Listing 5.37. (Listing 5.37 uses assert_equal <expected>, <actual>, which verifies that the expected result matches the actual value when compared with the == operator.) 
 Ok i make the changes.
