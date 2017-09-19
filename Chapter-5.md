@@ -54,13 +54,13 @@ footer {
 # Section 6
 ### 1) Update the layout links to use the helf route from Listing 5.29. 
 	A:Ok i make all changes:   
-Routes- 
+Routes:
 get  '/help',    to: 'static_pages#help', as: 'helf'
-Test- 
+Test:
 test "should get helf" do
 get helf_path
-Links- 
-<li><%= link_to "Helf",    helf_path %></li>  
+Links:
+         <li><%= link_to "Helf",    helf_path %></li>  
 ### 2) Revert the changes using Undo. 
         A:Ok i back the changes.  
 # Section 7   
