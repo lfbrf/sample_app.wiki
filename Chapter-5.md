@@ -1,17 +1,17 @@
 # Section 1
-### It’s well-known that no web page is complete without a cat image. Using the command in Listing 5.4, arrange to download the kitten pic shown in Figure 5.3.8    
+### 1) It’s well-known that no web page is complete without a cat image. Using the command in Listing 5.4, arrange to download the kitten pic shown in Figure 5.3.8    
    A: Ok i run the comand  curl -o app/assets/images/rails.png -OL https://softcover.s3.amazonaws.com/636/ruby_on_rails_tutorial_4th_edition/images/figures/kitten.jpg   
-### Using the mv command, move kitten.jpg to the correct asset directory for images (Section 5.2.1).    
-   A: Ok i run the mv command
-Using image_tag, add kitten.jpg to the Home page, as shown in Figure 5.4. 
-Ok i change the home:
-<%= link_to image_tag("kitten.png", alt: "Rails logo"),'http://rubyonrails.org/' %>
-
-	Using code like that shown in Listing 5.10, comment out the cat image from Section 5.1.1.1. Verify using a web inspector that the HTML for the image no longer appears in the page source.
-	Don`t appear, it is commented in the spect too. 
-By adding the CSS in Listing 5.11 to custom.scss, hide all images in the application—currently just the Rails logo on the Home page). Verify with a web inspector that, although the image doesn’t appear, the HTML source is still present.
-	Work fine in spector the path of image are display gray like the comment, so don`t display the image.
-
+### 2) Using the mv command, move kitten.jpg to the correct asset directory for images (Section 5.2.1).    
+   A: Ok i run the mv command   
+### 3) Using image_tag, add kitten.jpg to the Home page, as shown in Figure 5.4. 
+   A: Ok i change the home:  
+             <%= link_to image_tag("kitten.png", alt: "Rails logo"),'http://rubyonrails.org/' %>
+# Section 2
+### 1) Using code like that shown in Listing 5.10, comment out the cat image from Section 5.1.1.1. Verify using a web inspector that the HTML for the image no longer appears in the page source.   
+	A:Don`t appear, it is commented in the spect too. 
+### 2)By adding the CSS in Listing 5.11 to custom.scss, hide all images in the application—currently just the Rails logo on the Home page). Verify with a web inspector that, although the image doesn’t appear, the HTML source is still present.   
+	A: Work fine in spector the path of image are display gray like the comment, so don`t display the image.  
+# Section 3
 	Replace the default Rails head with the call to render shown in Listing 5.18. Hint: For 		convenience, cut the default header rather than just deleting it. 
 	Ok i make the changes
 Because we haven’t yet created the partial needed by Listing 5.18, the tests should be red. Confirm that this is the case. 
