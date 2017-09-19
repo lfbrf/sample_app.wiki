@@ -42,23 +42,18 @@ footer {
  		 margin-left: 15px;
 	}
   }
-}
+}   
+# Section 5
+### 1)It’s possible to use a named route other than the default using the as: option. Drawing inspiration from this famous Far Side comic strip, change the route for the Help page to use helf (Listing 5.29).    
+	A:Ok i make the changes.   
+### 2) Confirm that the tests are now red. Get them to green by updating the route in Listing 5.28. 
+        A:Yes, it is red. i change the controler test and now are green.
+### 3) Revert the changes from these exercises using Undo.
+	A:Ok i make the cahnges.
 
-
-
-
-It’s possible to use a named route other than the default using the as: option. Drawing inspiration from this famous Far Side comic strip, change the route for the Help page to use helf (Listing 5.29). 
-	Ok i make the changes
-1. Confirm that the tests are now red. Get them to green by updating the route in Listing 5.28. 
-Yes, it is red. i change the controler test and now are green.
-2. Revert the changes from these exercises using Undo.
-	Ok i make the cahnges.
-
-
-
-
-Update the layout links to use the helf route from Listing 5.29. 
-	Ok i make all changes:
+# Section 6
+### 1) Update the layout links to use the helf route from Listing 5.29. 
+	A:Ok i make all changes:   
 Routes:
 get  '/help',    to: 'static_pages#help', as: 'helf'
 Test:
@@ -66,11 +61,10 @@ test "should get helf" do
 get helf_path
 Links:
 <li><%= link_to "Helf",    helf_path %></li>
-Revert the changes using Undo. 
-Ok i back the changes.
-
-In the footer partial, change about_path to contact_path and verify that the tests catch the error. 
-	Yes the normal test and the integration detect the error.
+### 2) Revert the changes using Undo. 
+        A:Ok i back the changes.
+### 3)In the footer partial, change about_path to contact_path and verify that the tests catch the error. 
+	A:Yes the normal test and the integration detect the error.
 It’s convenient to use the full_title helper in the tests by including the Application helper into the test helper, as shown in Listing 5.35. We can then test for the right title using code like Listing 5.36. This is brittle, though, because now any typo in the base title (such as “Ruby on Rails Tutoial”) won’t be caught by the test suite. Fix this problem by writing a direct test of the full_title helper, which involves creating a file to test the application helper and then filling in the code indicated with FILL_IN in Listing 5.37. (Listing 5.37 uses assert_equal <expected>, <actual>, which verifies that the expected result matches the actual value when compared with the == operator.) 
 Ok i make the changes.
 Per Table 5.1, change the route in Listing 5.41 to use signup_path instead of users_new_url. 
