@@ -72,4 +72,19 @@
     >> user.created_at  
     => Mon, 23 May 2016 19:05:58 UTC +00:00  
     >>   
+# Section 6  
+### 1) In the console, confirm that a new user is currently valid.  
+    >> @user = User.new(name: "Example User", email: "user@example.com")  
+    => #<User id: nil, name: "Example User", email: "user@example.com", created_at: nil, updated_at: nil>  
+    >> @user.valid?  
+    => true  
+    >>   
+
+### 2) Confirm that the user created in Section 6.1.3 is also valid.  
+    >> user = User.new(name: "Michael Hartl", email: "mhartl@example.com")  
+    => #<User id: nil, name: "Michael Hartl", email: "mhartl@example.com", created_at: nil, updated_at: nil>  
+    >> user.valid?  
+    => true  
+    >>   
+
  
