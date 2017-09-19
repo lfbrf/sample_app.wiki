@@ -12,14 +12,14 @@
 ### 2)By adding the CSS in Listing 5.11 to custom.scss, hide all images in the application—currently just the Rails logo on the Home page). Verify with a web inspector that, although the image doesn’t appear, the HTML source is still present.   
 	A: Work fine in spector the path of image are display gray like the comment, so don`t display the image.  
 # Section 3
-	Replace the default Rails head with the call to render shown in Listing 5.18. Hint: For 		convenience, cut the default header rather than just deleting it. 
-	Ok i make the changes
-Because we haven’t yet created the partial needed by Listing 5.18, the tests should be red. Confirm that this is the case. 
-A: Yes, it is red.
-Create the necessary partial in the layouts directory, paste in the contents, and verify that the tests are now green again. 
-A: Yes, now it’s green.
-
-	As suggested in Section5.2.2, go through the steps to convert the footer CSS from Listing5.17 to Listing5.20 to SCSS by hand. 
+### 1) Replace the default Rails head with the call to render shown in Listing 5.18. Hint: For 		convenience, cut the default header rather than just deleting it.  
+        A: Ok i make the changes
+### 2) Because we haven’t yet created the partial needed by Listing 5.18, the tests should be red. Confirm that this is the case. 
+        A: Yes, it is red.
+### 3) Create the necessary partial in the layouts directory, paste in the contents, and verify that the tests are now green again.   
+        A: Yes, now it’s green.
+# Section 4
+### 1) As suggested in Section5.2.2, go through the steps to convert the footer CSS from Listing5.17 to Listing5.20 to SCSS by hand.    
 footer {
   margin-top: 45px;
   padding-top: 5px;
