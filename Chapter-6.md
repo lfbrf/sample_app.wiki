@@ -19,3 +19,13 @@
 >> controller.class.superclass.superclass  
 => ActionController::Base  
 >>   
+# Section 3  
+### 1) Confirm that user.name and user.email are of class String.  
+    A: >> user.name.class  
+       => String   
+### 2) Of what class are the created_at and updated_at attributes? 
+     A: It`s date time zone,   
+    >> user.created_at.class  
+    => ActiveSupport::TimeWithZone  
+    >> user.updated_at.class  
+    => ActiveSupport::TimeWithZone  
