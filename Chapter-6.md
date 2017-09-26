@@ -86,5 +86,12 @@
     >> user.valid?  
     => true  
     >>   
+# Section 7   
+### 1) Make a new user called u and confirm that it’s initially invalid. What are the full error messages?  
+    => #<User id: nil, name: "", email: "luiz@gmail.com", created_at: nil, updated_at: nil>
+    >> u.valid?
+    => false
 
- 
+### 2) Confirm that u.errors.messages is a hash of errors. How would you access just the email errors? 
+    >> u.errors.full_messages  
+    => ["Name can't be blank"]
