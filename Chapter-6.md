@@ -135,4 +135,10 @@
      >> user6 = User.new(name: "Example3", email: "foo@bar..com")
      => #<User id: nil, name: "Example3", email: "foo@bar..com", created_at: nil, updated_at: nil>
      >> user6.valid?
-     => false
+     => false  
+# Section 10  
+### 1) Add a test for the email downcasing from Listing 6.32, as shown in Listing 6.33. This test uses the reload method for reloading a value from the database and the assert_equal method for testing equality. To verify that Listing 6.33 tests the right thing, comment out the before_save line to get to red, then uncomment it to get to green.  
+    Yes teh test work only with these lines.
+### 2) By running the test suite, verify that the before_save callback can be written using the “bang” method email.downcase! to modify the email attribute directly, as shown in Listing 6.34. 
+    Yes it could be.
+
