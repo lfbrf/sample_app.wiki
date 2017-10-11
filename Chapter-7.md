@@ -53,3 +53,7 @@ How does the URL on the unsubmitted signup form (Figure 7.12) compare to the URL
  # Section 11
 ## 1) In the console, confirm that you can use interpolation (Section 4.2.2) to interpolate a raw symbol. For example, ## 2) what is the return value of "#{:success}"?
 ## 3) How does the previous exercise relate to the flash iteration shown in Listing 7.30? 
+
+ # Section 12
+## 1) Using the Rails console, find by the email address to double-check that the new user was actually created. The result should look something like Listing 7.32.
+## 2) Create a new user with your primary email address. Verify that the Gravatar correctly appears. 
