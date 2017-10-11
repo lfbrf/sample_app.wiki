@@ -33,5 +33,12 @@
    <%= f.text_field :nome %>    
 ## 2) Confirm by replacing all occurrences of f with foobar that the name of the block variable is irrelevant as far as the result is concerned. Why might foobar nevertheless be a bad choice? 
 
- # Section 6
-## 1) Learn Enough HTML to Be Dangerous, in which all HTML is written by hand, doesn’t cover the form tag. Why not?
+ # Section 6  
+## 1) Learn Enough HTML to Be Dangerous, in which all HTML is written by hand, doesn’t cover the form tag. Why not?  
+
+ # Section 7  
+## 1) By hitting the URL /users/new?admin=1, confirm that the admin attribute appears in the params debug information.  
+
+ # Section 8  
+## 1) Confirm by changing the minimum length of passwords to 5 that the error message updates automatically as well.
+How does the URL on the unsubmitted signup form (Figure 7.12) compare to the URL for a submitted signup form (Figure 7.18)? Why don’t they match? 
