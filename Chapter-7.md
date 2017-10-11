@@ -29,5 +29,6 @@
 ## 1) In Listing 7.15, replace :name with :nome. What error message do you get as a result?  
  ### A:  
    NoMethodError in Users#new 
-   error in line 8    <%= f.text_field :nome %>   
+   error in line 8   
+   <%= f.text_field :nome %>    
 ## 2) Confirm by replacing all occurrences of f with foobar that the name of the block variable is irrelevant as far as the result is concerned. Why might foobar nevertheless be a bad choice? 
