@@ -32,3 +32,6 @@
    error in line 8   
    <%= f.text_field :nome %>    
 ## 2) Confirm by replacing all occurrences of f with foobar that the name of the block variable is irrelevant as far as the result is concerned. Why might foobar nevertheless be a bad choice? 
+
+ # Section 6
+## 1) Learn Enough HTML to Be Dangerous, in which all HTML is written by hand, doesn’t cover the form tag. Why not?
