@@ -42,3 +42,14 @@
  # Section 8  
 ## 1) Confirm by changing the minimum length of passwords to 5 that the error message updates automatically as well.
 How does the URL on the unsubmitted signup form (Figure 7.12) compare to the URL for a submitted signup form (Figure 7.18)? Why don’t they match? 
+ # Section 9
+## 1) Write a test for the error messages implemented in Listing 7.20. How detailed you want to make your tests is up to you; a suggested template appears in Listing 7.25.  
+## 2) The URLs for an unsubmitted signup form and for a submitted signup form are /signup and /users, respectively, which don’t match. This is due to our use of a custom named route in the former case (added in Listing 5.43) and a default RESTful route in the latter case (Listing 7.3). Resolve this discrepancy by adding the code shown in Listing 7.26 and Listing 7.27. Submit the new form to confirm that both cases now use the same /signup URL. Are the tests still green? Why?  
+## 3) Update the post in Listing 7.25 to use the new URL from the previous exercise. Confirm that the tests are still green.  
+## 4) Confirm by reverting Listing 7.27 to its previous form (Listing 7.20) that the tests are still green. This is a problem, because the URL being posted to isn’t right. Add an assert_select to the test in Listing 7.25 to catch this bug and get to red, then change the form back to Listing 7.27 to get the tests green again. Hint: Test for the presence of ’form[action="/signup"]’ before posting to the form in the test.  
+ # Section 10
+## 1) Using the Rails console, verify that a user is in fact created when submitting valid information.  
+## 2) Confirm by updating Listing 7.28 and submitting a valid user that redirect_to user_url(@user) has the same effect as redirect_to @user. 
+ # Section 11
+## 1) In the console, confirm that you can use interpolation (Section 4.2.2) to interpolate a raw symbol. For example, ## 2) what is the return value of "#{:success}"?
+## 3) How does the previous exercise relate to the flash iteration shown in Listing 7.30? 
