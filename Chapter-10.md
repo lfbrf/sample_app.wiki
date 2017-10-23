@@ -5,21 +5,21 @@
 ## 2)  Remove the duplicated form code by refactoring the new.html.erb and edit.html.erb views to use the partial in Listing 10.5, as shown in Listing 10.6 and Listing 10.7. Note the use of the provide method, which we used before in Section 3.4.3 to eliminate duplication in the layout.3 (If you solved the exercise corresponding to Listing 7.27, this exercise won’t work exactly as written, and you’ll have to apply your technical sophistication to resolve the discrepancy. My suggestion is to use the variable-passing technique shown in Listing 10.5 to pass the needed URL from Listing 10.6 and Listing 10.7 to the form in Listing 10.5.)
 ### Form and edit:
 `
-  <%= form_for(@user, url: yield(:path)) do |f| %>
-    <%= render 'shared/error_messages', object: @user %>
-    <%= f.label :name %>
-    <%= f.text_field :name, class: 'form-control' %>
-    <%= f.label :email %>
-    <%= f.email_field :email, class: 'form-control' %>
-    <%= f.label :password %>
-    <%= f.password_field :password, class: 'form-control' %>
-    <%= f.label :password_confirmation %>
-    <%= f.password_field :password_confirmation, class: 'form-control' %>
-    <%= f.submit yield(:button_text), class: "btn btn-primary" %>
-  <% end %>  
-  <% provide(:title, 'Edit user') %>
-  <% provide(:button_text, 'Save changes') %>
-  <% provide(:path, user_path) %> `
+  <%= form_for(@user, url: yield(:path)) do |f| %>  
+    <%= render 'shared/error_messages', object: @user %>  
+    <%= f.label :name %>  
+    <%= f.text_field :name, class: 'form-control' %>  
+    <%= f.label :email %>  
+    <%= f.email_field :email, class: 'form-control' %>  
+    <%= f.label :password %>  
+    <%= f.password_field :password, class: 'form-control' %>  
+    <%= f.label :password_confirmation %>  
+    <%= f.password_field :password_confirmation, class: 'form-control' %>  
+    <%= f.submit yield(:button_text), class: "btn btn-primary" %>  
+  <% end %>    
+  <% provide(:title, 'Edit user') %>  
+  <% provide(:button_text, 'Save changes') %>  
+  <% provide(:path, user_path) %>   `  
 
 <div class="row">
   <div class="col-md-6 col-md-offset-3">
