@@ -1,5 +1,5 @@
-`
-Started with run options --seed 24669
+
+> Started with run options --seed 24669
 
   38/38: [=================================] 100% Time: 00:00:11, Time: 00:00:11
 
