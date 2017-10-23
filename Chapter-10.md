@@ -21,8 +21,6 @@
 <% provide(:button_text, 'Save changes') %>
 <% provide(:path, user_path) %>  `
 `
-`
-<h1>Update your profile</h1>
 <div class="row">
   <div class="col-md-6 col-md-offset-3">
     <%= render 'form' %>
