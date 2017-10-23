@@ -29,7 +29,7 @@
         ###< href="http://gravatar.com/emails" target="_blank" rel="noopener">Change<a>  
       ###</div>  
     ###</div>  
-  ###</div>  
+  ### </div>  
 
 # 10.1.2   
 ## 1) Confirm by submitting various invalid combinations of username, email, and password that the edit form won’t accept invalid submissions.  
