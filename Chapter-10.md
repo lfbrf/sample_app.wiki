@@ -83,10 +83,9 @@
 # 10.3.1
 1) We’ve now filled in all the links in the site layout. Write an integration test for all the layout links, including the proper behavior for logged-in and non-logged-in users. Hint: Use the log_in_as helper and add to the steps shown in Listing 5.32 .  
 A:  
-       def setup  
-         @user = users(:michael)  
-       end  
-  
+         def setup  
+           @user = users(:michael)  
+         end  
       test "layout links for logged-in and non-logged-in users" do  
         get root_path  
         assert_template 'static_pages/home'  
