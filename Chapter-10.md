@@ -26,11 +26,11 @@
     <%= render 'form' %>
     <div class="gravatar_edit">
       <%= gravatar_for @user %>
-      <a href="http://gravatar.com/emails" target="_blank" rel="noopener">Change</a>
+      `<a href="http://gravatar.com/emails" target="_blank" rel="noopener">Change</a>`
     </div>
   </div>
 </div>
-`
+
 # 10.1.2   
 ## 1) Confirm by submitting various invalid combinations of username, email, and password that the edit form won’t accept invalid submissions.  
 ### A: Ok i try invalid email, password and username and now a messages in red apear.  
