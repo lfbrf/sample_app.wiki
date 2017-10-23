@@ -52,7 +52,7 @@
 ### A: Becouse this informations sometimes have precious informations that could be managed only by apropiate user, or in some cases only by administrator.  
 ## 2) Which action could you more easily test in a browser?   
 ### A: The edit action.
-# 10.3.3
+# 10.2.3
 ## 1)    Write a test to make sure that friendly forwarding only forwards to the given URL the first time. On subsequent login attempts, the forwarding URL should revert to the default (i.e., the profile page). Hint: Add to the test in Listing 10.29 by checking for the right value of session[:forwarding_url].
 ### A:
     test "successful edit with friendly forwarding" do
@@ -80,3 +80,32 @@
         def new  
           debugger  
         end  
+# 10.3.1
+1) We’ve now filled in all the links in the site layout. Write an integration test for all the layout links, including the proper behavior for logged-in and non-logged-in users. Hint: Use the log_in_as helper and add to the steps shown in Listing 5.32 .  
+A:  
+def setup  
+    @user = users(:michael)  
+  end  
+  
+  test "layout links for logged-in and non-logged-in users" do  
+    get root_path  
+    assert_template 'static_pages/home'  
+    assert_select "a[href=?]", root_path, count: 2  
+    assert_select "a[href=?]", help_path  
+    assert_select "a[href=?]", about_path  
+    assert_select "a[href=?]", contact_path  
+    assert_select "a[href=?]", signup_path  
+    assert_select "a[href=?]", login_path  
+    log_in_as(@user)  
+    get root_path  
+    assert_select "a[href=?]", root_path, count: 2  
+    assert_select "a[href=?]", help_path  
+    assert_select "a[href=?]", about_path  
+    assert_select "a[href=?]", contact_path  
+    assert_select "a[href=?]", login_path, count: 0  
+    assert_select "a[href=?]", users_path  
+    assert_select "a[href=?]", logout_path  
+    assert_select "a[href=?]", "#", text: "Account"  
+    assert_select "a[href=?]", user_path(@user)  
+    assert_select "a[href=?]", edit_user_path(@user)  
+  end  
