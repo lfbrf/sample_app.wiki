@@ -8,7 +8,7 @@
     luiz 19:25 :~/sample_app  (account-activation)   
 ## 2) Why does Table 11.2 list the _url form of the named route instead of the _path form? Hint: We’re going to use it in an email.  
 ### A: It`s becouse when use email for example, use _url so return the absolute path, but while use a _path return the relative path.   
-# 11.5
+# 11.1.2
 ## 1) Verify that the test suite is still green after the changes made in this section.  
 ### A: Yes it still green     
      Started with run options --seed 10758   
@@ -34,4 +34,15 @@
         Finished in 3.57858s  
         38 tests, 163 assertions, 0 failures, 0 errors, 0 skips  
         luiz 20:12 :~/sample_app  (account-activation)   
+
+
+# 11.2.1  
+## 1) At the console, verify that the escape method in the CGI module escapes out the email address as shown in Listing 11.15. What is the escaped value of the string "Don’t panic!"?   
+### A: this is the result:  
+        Loading development environment (Rails 5.1.2)  
+        >> CGI.escape('foo@example.com')  
+        => "foo%40example.com"  
+        >> CGI.escape('Don`t panic!')  
+        => "Don%60t+panic%21"  
+# 11.2.2  
 
