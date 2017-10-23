@@ -19,9 +19,8 @@
 <% end %>  
 <% provide(:title, 'Edit user') %>
 <% provide(:button_text, 'Save changes') %>
-<% provide(:path, user_path) %>  `
-`
-`
+<% provide(:path, user_path) %>         
+
 <div class="row">
   <div class="col-md-6 col-md-offset-3">
     <%= render 'form' %>
