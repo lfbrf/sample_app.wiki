@@ -17,4 +17,10 @@
      38 tests, 163 assertions, 0 failures, 0 errors, 0 skips      
      luiz 19:58 :~/sample_app  (account-activation)   
 ## 2) By instantiating a User object in the console, confirm that calling the create_activation_digest method raises a NoMethodError due to its being a private method. What is the value of the user’s activation digest?  
+### A: This is the value of digest:   
+      >> usuario = User.new  
+      => #<User id: nil, name: nil, email: nil, created_at: nil, updated_at: nil, password_digest: nil,   
+      remember_digest: nil, admin: false, activation_digest: nil, activated: false, activated_at: nil>   
+      >> usuario.create_activation_digest  
+      => "$2a$10$2vPTYIiH0x/ruvBknkpwMu.xYpuBZhSHf0AQQdSyarVK.CNNvqr22"  
 ## 3) In Listing 6.34, we saw that email downcasing can be written more simply as email.downcase! (without any assignment). Make this change to the downcase_email method in Listing 11.3 and verify by running the test suite that it works.  
