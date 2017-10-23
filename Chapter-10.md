@@ -124,5 +124,27 @@
   password_digest: "$2a$10$p8M9eXLCF/gJf3VkaEesR.WvV725GpV.ZLIdSc1NOce...", remember_digest: nil, admin:   
   false>]>  
   >>   
+## 2) What is the Ruby class of the pagination object? How does it compare to the class of User.all?  
+### A:  As we can see, use the same class.  
+   >> User.paginate(page: nil).class  
+  => User::ActiveRecord_Relation  
+  >> User.all.class  
+  => User::ActiveRecord_Relation  
+# 10.3.4
+## 1) By commenting out the pagination links in Listing 10.45, confirm that the test in Listing 10.48 goes red.
+  A: OK, comenting the  <%= will_paginate %> the test go red as we can see.  
+  FAIL["test_index_as_admin_including_pagination_and_delete_links", UsersIndexTest, 2.707178558999658]   
+## 2) Q: Confirm that commenting out only one of the calls to will_paginate leaves the tests green. How would you test for the presence of both sets of will_paginate links? Hint: Use a count from Table 5.2.  
+### A: Yes, comenting only one of the paginate links we get gren test as we can see.  
+    37/37: [=================================] 100% Time: 00:00:02, Time: 00:00:02  
+   
+  Finished in 2.86011s  
+  37 tests, 161 assertions, 0 failures, 0 errors, 0 skips  
+
+
+
+
+
+
 
 
