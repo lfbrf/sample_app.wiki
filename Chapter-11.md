@@ -11,10 +11,10 @@
 # 11.5
 ## 1) Verify that the test suite is still green after the changes made in this section.  
 ### A: Yes it still green     
-   Started with run options --seed 10758   
-     38/38: [=================================] 100% Time: 00:00:03, Time: 00:00:03   
-   Finished in 3.44330s   
-   38 tests, 163 assertions, 0 failures, 0 errors, 0 skips      
-   luiz 19:58 :~/sample_app  (account-activation)   
+     Started with run options --seed 10758   
+       38/38: [=================================] 100% Time: 00:00:03, Time: 00:00:03   
+     Finished in 3.44330s   
+     38 tests, 163 assertions, 0 failures, 0 errors, 0 skips      
+     luiz 19:58 :~/sample_app  (account-activation)   
 ## 2) By instantiating a User object in the console, confirm that calling the create_activation_digest method raises a NoMethodError due to its being a private method. What is the value of the user’s activation digest?  
 ## 3) In Listing 6.34, we saw that email downcasing can be written more simply as email.downcase! (without any assignment). Make this change to the downcase_email method in Listing 11.3 and verify by running the test suite that it works.  
