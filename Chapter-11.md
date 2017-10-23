@@ -10,7 +10,7 @@
 ### A: It`s becouse when use email for example, use _url so return the absolute path, but while use a _path return the relative path.   
 # 11.5
 ## 1) Verify that the test suite is still green after the changes made in this section.  
-### A: Yes it still green:     
+### A: Yes it still green     
    Started with run options --seed 10758   
      38/38: [=================================] 100% Time: 00:00:03, Time: 00:00:03   
    Finished in 3.44330s   
