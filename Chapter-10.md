@@ -20,7 +20,7 @@
 <% provide(:title, 'Edit user') %>
 <% provide(:button_text, 'Save changes') %>
 <% provide(:path, user_path) %> `
-"
+
 <div class="row">
   <div class="col-md-6 col-md-offset-3">
     <%= render 'form' %>
@@ -30,7 +30,7 @@
     </div>
   </div>
 </div>
-"
+
 # 10.1.2   
 ## 1) Confirm by submitting various invalid combinations of username, email, and password that the edit form won’t accept invalid submissions.  
 ### A: Ok i try invalid email, password and username and now a messages in red apear.  
