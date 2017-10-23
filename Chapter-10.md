@@ -108,3 +108,21 @@
         assert_select "a[href=?]", user_path(@user)  
         assert_select "a[href=?]", edit_user_path(@user)  
       end  
+# 10.3.2
+## 1)  Verify that trying to visit the edit page of another user results in a redirect as required by Section 10.2.2.  
+### A:  If this occur the browser redirects to root path  
+
+# n    
+## 1)  Confirm at the console that setting the page to nil pulls out the first page of users.  
+### A:   
+  >> User.paginate(page:nil)   
+    User Load (15.6ms)  SELECT  "users".* FROM "users" LIMIT ? OFFSET ?  [["LIMIT", 11], ["OFFSET", 0]]  
+  => #<ActiveRecord::Relation [#<User id: 1, name: "Luiz", email: "luizfelipebasile@gmail.com", created_at:   
+  "2017-10-23 01:48:01", updated_at: "2017-10-23 01:48:01", password_digest:   
+  "$2a$10$n0nk00ZQz05KKzAqTRv7teEAg7oo7z3tjMr8D95Qe.g...", remember_digest: nil, admin: false>, #<User id: 2,   
+  name: "Luiz", email: "d@d.com", created_at: "2017-10-23 01:59:14", updated_at: "2017-10-23 02:13:05",   
+  password_digest: "$2a$10$p8M9eXLCF/gJf3VkaEesR.WvV725GpV.ZLIdSc1NOce...", remember_digest: nil, admin:   
+  false>]>  
+  >>   
+
+
