@@ -21,15 +21,15 @@
   <% provide(:button_text, 'Save changes') %>  
   <% provide(:path, user_path) %>     
 
-  <div class="row">  
-    <div class="col-md-6 col-md-offset-3">  
-      <%= render 'form' %>  
-      <div class="gravatar_edit">  
-        <%= gravatar_for @user %>  
-        < href="http://gravatar.com/emails" target="_blank" rel="noopener">Change<a>  
-      </div>  
-    </div>  
-  </div>  
+###  <div class="row">  
+   ### <div class="col-md-6 col-md-offset-3">  
+      ###<%= render 'form' %>  
+      ###<div class="gravatar_edit">  
+        ###<%= gravatar_for @user %>  
+        ###< href="http://gravatar.com/emails" target="_blank" rel="noopener">Change<a>  
+      ###</div>  
+    ###</div>  
+  ###</div>  
 
 # 10.1.2   
 ## 1) Confirm by submitting various invalid combinations of username, email, and password that the edit form won’t accept invalid submissions.  
