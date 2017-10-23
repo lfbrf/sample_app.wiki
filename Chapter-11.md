@@ -25,6 +25,7 @@
       => "$2a$10$2vPTYIiH0x/ruvBknkpwMu.xYpuBZhSHf0AQQdSyarVK.CNNvqr22"  
 ## 3) In Listing 6.34, we saw that email downcasing can be written more simply as email.downcase! (without any assignment). Make this change to the downcase_email method in Listing 11.3 and verify by running the test suite that it works.  
 ### A: Ok, i make the changes and the test are ok, as we can see:    
+### User.rb file:  
         def downcase_email  
           email.downcase!   
         end  
