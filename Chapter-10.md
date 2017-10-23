@@ -165,9 +165,21 @@
       assert_not @other_user.reload.admin?  
     end  
 
-# 10.4.2 
-## 1) As the admin user, destroy a few sample users through the web interface. What are the corresponding entries in the server log?  
-
+# 10.4.3 User  
+## 1) As the admin user, destroy a few sample users through the web interface. What are the corresponding entries in the server log?   
+### A: By comenting out this line  #before_action :admin_user,     only: :destroy   
+  in users controller i have a red test:  
+    FAIL["test_should_redirect_destroy_when_logged_in_as_a_non-admin", UsersControllerTest, 2.9984284160000243]  
+   test_should_redirect_destroy_when_logged_in_as_a_non-admin#UsersControllerTest (3.00s)  
+          "User.count" didn't change by 0.  
+          Expected: 34  
+            Actual: 33  
+          test/controllers/users_controller_test.rb:65:in `block in <class:UsersControllerTest>'  
+  
+    38/38: [=================================] 100% Time: 00:00:03, Time: 00:00:03  
+  
+  Finished in 3.39325s  
+  38 tests, 162 assertions, 1 failures, 0 errors, 0 skips  
 
 
 
