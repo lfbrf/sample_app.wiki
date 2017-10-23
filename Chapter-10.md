@@ -141,8 +141,32 @@
   Finished in 2.86011s  
   37 tests, 161 assertions, 0 failures, 0 errors, 0 skips  
 
+# 10.3.5
+## 1) Comment out the render line in Listing 10.52 and confirm that the resulting tests are red.  
+ ### A: Yes, if we coment, the test display this error:    
+  FAIL["test_index_as_admin_including_pagination_and_delete_links", UsersIndexTest, 2.3238673399991967]  
+   test_index_as_admin_including_pagination_and_delete_links#UsersIndexTest (2.32s)   
 
+# 10.4.1
+## 1) By issuing a PATCH request directly to the user path as shown in Listing 10.56, verify that the admin attribute isn’t editable through the web. To be sure your test is covering the right thing, your first step should be to add admin to the list of permitted parameters in user_params so that the initial test is red.  
+### A: In users controller : 
+   def user_params  
+        params.require(:user).permit(:name, :email, :admin, :password,  
+                                     :password_confirmation)  
+      end  
+  And this is the test:  
+      test "should not allow the admin attribute to be edited via the web" do  
+      log_in_as(@other_user)  
+      assert_not @other_user.admin?  
+      patch user_path(@other_user), params: {  
+                                      user: { password:              @other_user.password,  
+                                              password_confirmation: @other_user.password,  
+                                              admin: true } }  
+      assert_not @other_user.reload.admin?  
+    end  
 
+# 10.4.2 
+## 1) As the admin user, destroy a few sample users through the web interface. What are the corresponding entries in the server log?  
 
 
 
