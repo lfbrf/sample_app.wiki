@@ -76,6 +76,7 @@
     assert_redirected_to user_url(@user)
     end  
 ## 2)  Put a debugger (Section 7.1.3) in the Sessions controller’s new action, then log out and try to visit /users/1/edit. Confirm in the debugger that the value of session[:forwarding_url] is correct. What is the value of request.get? for the new action? (Sometimes the terminal can freeze up or act strangely when you’re using the debugger; use your technical sophistication (Box 1.1) to resolve any issues.)   
-### A:  def new  
+### A:  
+        def new  
           debugger  
         end  
