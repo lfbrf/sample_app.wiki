@@ -26,7 +26,7 @@
     <%= render 'form' %>
     <div class="gravatar_edit">
       <%= gravatar_for @user %>
-      `<a href="http://gravatar.com/emails" target="_blank" rel="noopener">Change</a>`
+      `<a href="http://gravatar.com/emails" target="_blank" rel="noopener">Change<a>`
     </div>
   </div>
 </div>
