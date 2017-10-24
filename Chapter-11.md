@@ -47,5 +47,4 @@
 # 11.2.2  
 ## 1) Preview the email templates in your browser. What do the Date fields read for your previews?  
 ### A: The date that print in the screen is the next day, in my case Tue, 24 Oct 2017 00:05:19   
- ![](file:///home/luiz/Imagens/Captura%20de%20tela%20de%202017-10-23%2022-09-00.png)
-
+![1](https://imgur.com/a/zvINq)
