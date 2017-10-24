@@ -45,4 +45,5 @@
         >> CGI.escape('Don`t panic!')  
         => "Don%60t+panic%21"  
 # 11.2.2  
+## 1) Preview the email templates in your browser. What do the Date fields read for your previews?  
 
