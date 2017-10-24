@@ -47,3 +47,13 @@
 # 11.2.2  
 ## 1) Preview the email templates in your browser. What do the Date fields read for your previews?  
 ### A: The date for account activation was Tue, 24 Oct 2017 00:05:19 +0000. And the date for reset password was Tue, 24 Oct 2017 00:20:00 +0000   
+# 11.2.3  
+## 1) Verify that the full test suite is still green.  
+### A: Yes it still green:  
+         Started with run options --seed 41158  
+           2/2: [===================================] 100% Time: 00:00:02, Time: 00:00:02  
+         Finished in 2.03853s  
+         2 tests, 14 assertions, 0 failures, 0 errors, 0 skips  
+         luiz 22:25 :~/sample_app  (account-activation)   
+## 2) Confirm that the test goes red if you remove the call to CGI.escape in Listing 11.20.  
+
