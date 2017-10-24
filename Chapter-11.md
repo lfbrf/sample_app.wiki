@@ -57,3 +57,7 @@
          luiz 22:25 :~/sample_app  (account-activation)   
 ## 2) Confirm that the test goes red if you remove the call to CGI.escape in Listing 11.20.  
 
+  2/2: [===================================] 100% Time: 00:00:02, Time: 00:00:02
+
+Finished in 2.13692s
+2 tests, 14 assertions, 1 failures, 0 errors, 0 skips
