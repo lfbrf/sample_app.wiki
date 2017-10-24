@@ -154,4 +154,16 @@
         >> user.authenticated?(:remember, user.activation_token)  
         => false  
         >>  user.authenticated?(:activation, user.activation_token)  
-        => true  
+        => true   
+# 11.3.2  
+## 1) Paste in the URL from the email generated in Section 11.2.4. What is the activation token?
+  ### A: The activation code is bM_KMQ6lUGxh2ycBpDQ93w as we can see below.
+        http://localhost:3000/account_activations/bM_KMQ6lUGxh2ycBpDQ93w/edit?email=luizfelipebasile%40hotmail.com.br   
+## 2) Verify at the console that the User is authenticated according to the activation token in the URL from the previous exercise. Is the user now activated?  
+  ### A: Now The user is activated as we can see:  
+        >> usuario = User.find_by(email: "luizfelipebasile@hotmail.com.br");  
+        ?> usuario.activated?  
+        User Load (0.4ms)  SELECT  "users".* FROM "users" WHERE "users"."email" = ? LIMIT ?  [["email",   
+        "luizfelipebasile@hotmail.com.br"], ["LIMIT", 1]]  
+         => true  
+
