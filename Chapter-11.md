@@ -62,7 +62,11 @@
          2 tests, 14 assertions, 1 failures, 0 errors, 0 skips   
 ## 1) Sign up as a new user and verify that you’re properly redirected. What is the content of the generated 
          email in the server log? What is the value of the activation token?  
-         This is the console log:  
+   ### A: Activation token:   
+            User Load (0.4ms)  SELECT  "users".* FROM "users" ORDER BY "users"."id" DESC LIMIT ?  [["LIMIT", 1]]  
+            => "$2a$10$G8BgaPP5T1QSBfMr7b3SYejH8kqQYNlBsPqr2vEGUXUtMpj/NiZmS"
+
+   ### This is the console log:  
          UserMailer#account_activation: processed outbound mail in 246.0ms  
          Sent mail to luizfelipebasile@hotmail.com (11.6ms)  
          Date: Tue, 24 Oct 2017 00:31:25 -0200  
