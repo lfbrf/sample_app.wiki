@@ -131,3 +131,8 @@
         Completed 200 OK in 71ms (Views: 68.7ms | ActiveRecord: 0.0ms)  
 
 ## 2) Verify at the console that the new user has been created but that it is not yet activated.  
+### A: 
+         >>  User.last.activated?  
+         User Load (0.4ms)  SELECT  "users".* FROM "users" ORDER BY "users"."id" DESC LIMIT ?  [["LIMIT", 1]]  
+         => false  
+
