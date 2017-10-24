@@ -186,7 +186,72 @@
 
 # 11.4   
 ## 1) Sign up for a new account in production. Did you get the email?  
-### A: Yes it works fine.
+### A: Yes it works fine. link of heroku   sample-app-luiz-felipe.herokuapp.com 
 ## 2) Click on the link in the activation email to confirm that it works. What is the corresponding entry in the server log? Hint: Run heroku logs at the command line.
+### A: Yes users can activate their accounts with the link  
+### This was the log:  
+                     2017-10-24T20:26:37.786240+00:00 heroku[router]: at=info method=POST path="/users" 
+                     host=sample-app-luiz-felipe.herokuapp.com request_id=fbf709bc-a9a5-40c3-9218-315f002dae4d 
+                     fwd="186.212.24.201" dyno=web.1 connect=0ms service=1580ms status=302 bytes=1055 
+                     protocol=https
+                     2017-10-24T20:26:37.785865+00:00 app[web.1]: I, [2017-10-24T20:26:37.785753 #11]  INFO -- : 
+                     [fbf709bc-a9a5-40c3-9218-315f002dae4d] Sent mail to 
+                     luizfelipebasileribeirofilho@hotmail.com (1288.1ms)
+                     2017-10-24T20:26:37.785908+00:00 app[web.1]: D, [2017-10-24T20:26:37.785853 #11] DEBUG -- : 
+                     [fbf709bc-a9a5-40c3-9218-315f002dae4d] Date: Tue, 24 Oct 2017 20:26:36 +0000
+                     2017-10-24T20:26:37.785911+00:00 app[web.1]: From: from@example.com
+                     2017-10-24T20:26:37.785912+00:00 app[web.1]: To: luizfelipebasileribeirofilho@hotmail.com
+                     2017-10-24T20:26:37.785914+00:00 app[web.1]: Message-ID: 
+                     <59efa1fc7a539_b26a04a845653@b271f8c7-47c8-41a7-84eb-035ce9639d70.mail>
+                     2017-10-24T20:26:37.785914+00:00 app[web.1]: Subject: Account activation
+                     2017-10-24T20:26:37.785915+00:00 app[web.1]: Mime-Version: 1.0
+                     2017-10-24T20:26:37.785916+00:00 app[web.1]: Content-Type: multipart/alternative;
+                     2017-10-24T20:26:37.785917+00:00 app[web.1]:  boundary="--
+                     ==_mimepart_59efa1fc7926b_b26a04a8455c4";
+                     2017-10-24T20:26:37.785918+00:00 app[web.1]:  charset=UTF-8
+                     2017-10-24T20:26:37.785919+00:00 app[web.1]: Content-Transfer-Encoding: 7bit
+                     2017-10-24T20:26:37.785920+00:00 app[web.1]: 
+                     2017-10-24T20:26:37.785920+00:00 app[web.1]: 
+                     2017-10-24T20:26:37.785921+00:00 app[web.1]: ----==_mimepart_59efa1fc7926b_b26a04a8455c4
+                     2017-10-24T20:26:37.785922+00:00 app[web.1]: Content-Type: text/plain;
+                     2017-10-24T20:26:37.785922+00:00 app[web.1]:  charset=UTF-8
+                     2017-10-24T20:26:37.785923+00:00 app[web.1]: Content-Transfer-Encoding: 7bit
+                     2017-10-24T20:26:37.785924+00:00 app[web.1]: 
+                     2017-10-24T20:26:37.785924+00:00 app[web.1]: 
+                     2017-10-24T20:26:37.785925+00:00 app[web.1]: Hi Luiz,
+                     2017-10-24T20:26:37.785925+00:00 app[web.1]: 
+                     2017-10-24T20:26:37.785926+00:00 app[web.1]: Welcome to the Sample App! Click on the link 
+                     below to activate your account:
+                     2017-10-24T20:26:37.785927+00:00 app[web.1]: 
+                     2017-10-24T20:26:37.785929+00:00 app[web.1]: https://sample-app-luiz-
+                     felipe.herokuapp.com/account_activations/f3QnTmZ3fINSRYdHK-uORg/edit?
+                     email=luizfelipebasileribeirofilho%40hotmail.com
+                     2017-10-24T20:26:37.785930+00:00 app[web.1]: 
+                     2017-10-24T20:26:37.785930+00:00 app[web.1]: ----==_mimepart_59efa1fc7926b_b26a04a8455c4
+                     2017-10-24T20:26:37.785931+00:00 app[web.1]: Content-Type: text/html;
+                     2017-10-24T20:26:37.785931+00:00 app[web.1]:  charset=UTF-8
+                     2017-10-24T20:26:37.785932+00:00 app[web.1]: Content-Transfer-Encoding: 7bit
+                     2017-10-24T20:26:37.785932+00:00 app[web.1]: 
+                     2017-10-24T20:26:37.785932+00:00 app[web.1]: <!DOCTYPE html>
+                     2017-10-24T20:26:37.785933+00:00 app[web.1]: <html>
+                     2017-10-24T20:26:37.785933+00:00 app[web.1]:   <head>
+                     2017-10-24T20:26:37.785934+00:00 app[web.1]:     <meta http-equiv="Content-Type" 
+                     content="text/html; charset=utf-8" />
+                     2017-10-24T20:26:37.785934+00:00 app[web.1]:     <style>
+                     2017-10-24T20:26:37.785935+00:00 app[web.1]:       /* Email styles need to be inline */
+                     2017-10-24T20:26:37.785935+00:00 app[web.1]:     </style>
+                     2017-10-24T20:26:37.785935+00:00 app[web.1]:   </head>
+                     2017-10-24T20:26:37.785936+00:00 app[web.1]: 
+                     2017-10-24T20:26:37.785936+00:00 app[web.1]:   <body>
+                     2017-10-24T20:26:37.785936+00:00 app[web.1]:     <h1>Sample App</h1>
+                     2017-10-24T20:26:37.785937+00:00 app[web.1]: <p>Hi Luiz,</p>
+                     2017-10-24T20:26:37.785937+00:00 app[web.1]: 
+                     2017-10-24T20:26:37.785937+00:00 app[web.1]: 
+                     2017-10-24T20:26:37.785938+00:00 app[web.1]: </p>
+                     2017-10-24T20:26:37.785938+00:00 app[web.1]: <p>
+                     2017-10-24T20:26:37.785938+00:00 app[web.1]: Welcome to the Sample App! Click on the link 
+                    below to activate your account:
+                         2017-10-24T20:26:37.785939+00:00 app[web.1]: 
+                         2017-10-24T20:26:37.785941+00:00 app[web.1]: </html>
 
 
