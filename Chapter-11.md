@@ -166,4 +166,22 @@
         User Load (0.4ms)  SELECT  "users".* FROM "users" WHERE "users"."email" = ? LIMIT ?  [["email",   
         "luizfelipebasile@hotmail.com.br"], ["LIMIT", 1]]  
          => true  
+# 11.3.3   
+## 1) In Listing 11.35, the activate method makes two calls to the update_attribute, each of which requires a separate database transaction. By filling in the template shown in Listing 11.39, replace the two update_attribute calls with a single call to update_columns, which hits the database only once. After making the changes, verify that the test suite is still green.  
+### A: Yes, when I change the method activate to update_columns(activated: true, activated_at: Time.zone.now) in 
+user.rb i had a green test as we can see:  
+            40/40: [=================================] 100% Time: 00:00:04, Time: 00:00:04  
+            Finished in 4.37924s  
+            40 tests, 185 assertions, 0 failures, 0 errors, 0 skips  
+            luiz 16:42 :~/sample_app  (account-activation)   
+## 2) Right now all users are displayed on the user index page at /users and are visible via the URL /users/:id, but it makes sense to show users only if they are activated. Arrange for this behavior by filling in the template shown in Listing 11.40.9 (This uses the Active Record where method, which we’ll learn more about in Section 13.3.3.)    
+Ok i make this changes and it works:  
+              def index  
+                @users = User.where(activated: true).paginate(page: params[:page])  
+              end  
+             def show  
+                @user = User.find(params[:id])  
+                redirect_to root_url and return unless @user.activated?  
+             end  
+## 3) To test the code in the previous exercise, write integration tests for both /users and /users/:id.  
 
