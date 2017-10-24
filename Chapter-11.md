@@ -135,4 +135,23 @@
          >>  User.last.activated?  
          User Load (0.4ms)  SELECT  "users".* FROM "users" ORDER BY "users"."id" DESC LIMIT ?  [["LIMIT", 1]]  
          => false  
+# 11.3.1  
+## 1) Create and remember new user at the console. What are the user’s remember and activation tokens? What are the corresponding digests?   
+### A:  
+         >> user.remember_digest  
+         => "$2a$10$Nx.9fbSyZNbCEYd6trcOeel3TsQdl3Yyb7yGKZfBH1zSqbdUGl.wa"  
+         >> user.remember_token  
+         => "Oinp4cNjUP4wlGqzeh9mKA"  
+         >> user.activation_token  
+         => "Ov-c6CObbw5GmHIeZf0LMA"  
+         >> user.activation_digest  
+         => "$2a$10$HOhjw53F3YhYpE2ssVq7VOTxKiRCp/uNrrnf9/RxN6HbUqKQjhTKW"  
+         >> 
 
+## 2) Using the generalized authenticated? method from Listing 11.26, verify that the user is authenticated according to both the remember token and the activation token.    
+        >> user.authenticated?(:remember, user.remember_token)  
+        => true  
+        >> user.authenticated?(:remember, user.activation_token)  
+        => false  
+        >>  user.authenticated?(:activation, user.activation_token)  
+        => true  
