@@ -182,5 +182,11 @@
                 @user = User.find(params[:id])  
                 redirect_to root_url and return unless @user.activated?  
              end  
-## 3) To test the code in the previous exercise, write integration tests for both /users and /users/:id.  
+## 3) To test the code in the previous exercise, write integration tests for both /users and /users/:id.   
+
+# 11.4   
+## 1) Sign up for a new account in production. Did you get the email?  
+### A: Yes it works fine.
+## 2) Click on the link in the activation email to confirm that it works. What is the corresponding entry in the server log? Hint: Run heroku logs at the command line.
+
 
