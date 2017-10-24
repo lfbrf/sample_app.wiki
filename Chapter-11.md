@@ -59,4 +59,72 @@
 ### A: Yes, the test go red:  
          2/2: [===================================] 100% Time: 00:00:02, Time: 00:00:02  
          Finished in 2.13692s  
-         2 tests, 14 assertions, 1 failures, 0 errors, 0 skips  
+         2 tests, 14 assertions, 1 failures, 0 errors, 0 skips   
+## 1) Sign up as a new user and verify that you’re properly redirected. What is the content of the generated 
+         email in the server log? What is the value of the activation token?  
+         This is the console log:  
+         UserMailer#account_activation: processed outbound mail in 246.0ms  
+         Sent mail to luizfelipebasile@hotmail.com (11.6ms)  
+         Date: Tue, 24 Oct 2017 00:31:25 -0200  
+         From: from@example.com  
+         To: luizfelipebasile@hotmail.com  
+         Message-ID: <59eea5fd1e973_e19a971802531a@luiz-HP-Pavilion-dv6-Notebook-PC.mail>  
+         Subject: Account activation  
+         Mime-Version: 1.0   
+         Content-Type: multipart/alternative;  
+         boundary="--==_mimepart_59eea5fd1c730_e19a971802523";  
+        charset=UTF-8
+        Content-Transfer-Encoding: 7bit  
+  
+        ----==_mimepart_59eea5fd1c730_e19a971802523  
+        Content-Type: text/plain;  
+        charset=UTF-8  
+        Content-Transfer-Encoding: 7bit  
+        Hi Luiz,   
+
+           Welcome to the Sample App! Click on the link below to activate your account:  
+
+       http://localhost:3000/account_activations/T_ezfLN6hSEtbvmZJO_GNQ/edit?email=luizfelipebasile%40hotmail.com  
+
+       ----==_mimepart_59eea5fd1c730_e19a971802523  
+       Content-Type: text/html;  
+       charset=UTF-8  
+       Content-Transfer-Encoding: 7bit  
+
+        <!DOCTYPE html>  
+         <html>  
+          <head>  
+            <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />  
+               <style>  
+                 /* Email styles need to be inline */  
+               </style>  
+          </head>  
+
+          <body>  
+            <h1>Sample App</h1>  
+
+            <p>Hi Luiz,</p>  
+
+            <p>  
+              Welcome to the Sample App! Click on the link below to activate your account:  
+            </p>  
+
+            <a href="http://localhost:3000/account_activations/T_ezfLN6hSEtbvmZJO_GNQ/edit?email=luizfelipebasile%40hotmail.com">Activate</a>  
+          </body>  
+       </html>  
+
+        ----==_mimepart_59eea5fd1c730_e19a971802523--  
+
+        Redirected to http://localhost:3000/  
+        Completed 302 Found in 1155ms (ActiveRecord: 69.8ms)  
+
+        Started GET "/" for 127.0.0.1 at 2017-10-24 00:31:25 -0200  
+        Processing by StaticPagesController#home as HTML  
+           Rendering static_pages/home.html.erb within layouts/application  
+           Rendered static_pages/home.html.erb within layouts/application (3.8ms)  
+           Rendered layouts/_shim.html.erb (0.5ms)  
+           Rendered layouts/_header.html.erb (1.4ms)  
+           Rendered layouts/_footer.html.erb (0.8ms)  
+        Completed 200 OK in 71ms (Views: 68.7ms | ActiveRecord: 0.0ms)  
+
+## 2) Verify at the console that the new user has been created but that it is not yet activated.  
