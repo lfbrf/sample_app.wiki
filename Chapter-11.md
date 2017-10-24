@@ -168,8 +168,7 @@
          => true  
 # 11.3.3   
 ## 1) In Listing 11.35, the activate method makes two calls to the update_attribute, each of which requires a separate database transaction. By filling in the template shown in Listing 11.39, replace the two update_attribute calls with a single call to update_columns, which hits the database only once. After making the changes, verify that the test suite is still green.   
-### A: Yes, when I change the method activate to update_columns(activated: true, activated_at: Time.zone.now) in
-user.rb i had a green test as we can see:     
+### A: Yes, when I change the method activate to update_columns(activated: true, activated_at: Time.zone.now) in-user.rb i had a green test as we can see:     
             40/40: [=================================] 100% Time: 00:00:04, Time: 00:00:04  
             Finished in 4.37924s  
             40 tests, 185 assertions, 0 failures, 0 errors, 0 skips  
