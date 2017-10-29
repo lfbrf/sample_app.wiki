@@ -115,4 +115,17 @@
         User Load (0.4ms)  SELECT  "users".* FROM "users" ORDER BY "users"."id" DESC LIMIT ?  [["LIMIT", 1]]
         => Sun, 29 Oct 2017 22:48:53 UTC +00:00
 
+# 12.2.2
+## 1) Run just the mailer tests. Are they green?
+  ### A: Yes the tests are green:
+        Started with run options --seed 2013
+        40/40: [=================================] 100% Time: 00:00:04, Time: 00:00:04
+        Finished in 4.16032s
+        40 tests, 187 assertions, 0 failures, 0 errors, 0 skips
+## 2) Confirm that the test goes red if you remove the second call to CGI.escape in Listing 12.12.
+   ### A: The test fails 
+        FAIL["test_password_reset", UserMailerTest, 2.981045892000111]
+        test_password_reset#UserMailerTest (2.98s)
+        Expected /michael@example\.com/ to match # encoding: US-ASCII
+
 
