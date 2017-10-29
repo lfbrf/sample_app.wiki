@@ -24,11 +24,10 @@
                  mail to: "to@example.org"
 ## 2) Confirm at the console that the user in the previous exercise has valid reset_digest and reset_sent_at attributes, despite the error. What are the attribute values?  
    ### A: 
-       >> User.last.reset_digest
-                  User Load (0.5ms)  SELECT  "users".* FROM "users" ORDER BY "users"."id" DESC LIMIT ?  
-                 [["LIMIT", 1]]
-                 => "$2a$10$32111IuGm.kpkQOEPjZMju7.hwwRxDwua3PXNY.tcOBdT94euw6y."
-                 >> User.last.reset_sent_at
-                 User Load (0.4ms)  SELECT  "users".* FROM "users" ORDER BY "users"."id" DESC LIMIT ?  
-                 [["LIMIT", 1]]
-                 => Sun, 29 Oct 2017 22:38:46 UTC +00:00
+     >> User.last.reset_digest
+     User Load (0.5ms)  SELECT  "users".* FROM "users" ORDER BY "users"."id" DESC LIMIT ? [["LIMIT", 1]]
+     => "$2a$10$32111IuGm.kpkQOEPjZMju7.hwwRxDwua3PXNY.tcOBdT94euw6y."
+     >> User.last.reset_sent_at
+     User Load (0.4ms)  SELECT  "users".* FROM "users" ORDER BY "users"."id" DESC LIMIT ?  
+     [["LIMIT", 1]]
+      => Sun, 29 Oct 2017 22:38:46 UTC +00:00
