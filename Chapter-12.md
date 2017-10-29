@@ -107,4 +107,12 @@
        ----==_mimepart_59f65ad666256_4b4e112cf5410f3--
 
 ## 3) At the console, find the user object corresponding to the email address from the previous exercise and verify that it has valid reset_digest and reset_sent_at attributes.  
+  ### A: Yes it have a valid digest and sent as we can see:
+        >> User.last.reset_digest
+        User Load (0.3ms)  SELECT  "users".* FROM "users" ORDER BY "users"."id" DESC LIMIT ?  [["LIMIT", 1]]
+        => "$2a$10$/plB/AI3gXgZaI7b3Cs03.er8v4ieF8t3aIrUeOIZ.aBVa61esoj6"
+        >> User.last.reset_sent_at
+        User Load (0.4ms)  SELECT  "users".* FROM "users" ORDER BY "users"."id" DESC LIMIT ?  [["LIMIT", 1]]
+        => Sun, 29 Oct 2017 22:48:53 UTC +00:00
+
 
