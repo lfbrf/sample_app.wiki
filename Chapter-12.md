@@ -128,4 +128,9 @@
         test_password_reset#UserMailerTest (2.98s)
         Expected /michael@example\.com/ to match # encoding: US-ASCII
 
+# 12.3.1
+## 1) Follow the link in the email from the server log in Section 12.2.1.1. Does it properly render the form as shown in Figure 12.11?
+  ### A: Yes, it renders. 
+## 2) What happens if you submit the form from the previous exercise?
+  ### A: Occures a problem with the action update. Becouse it not implemented yet.
 
