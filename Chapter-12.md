@@ -134,3 +134,8 @@
 ## 2) What happens if you submit the form from the previous exercise?
   ### A: Occures a problem with the action update. Becouse it not implemented yet.
 
+# 12.3.2 
+
+## 1) Follow the email link from Section 12.2.1.1 again and submit mismatched passwords to the form. What is the error message?
+   ### Now validates the form, "The form contains two errors"
+## 2) In the console, find the user belonging to the email link, and retrieve the value of the password_digest attribute. Now submit valid matching passwords to the form shown in Figure 12.12. Did the submission appear to work? How did it affect the value of password_digest? Hint: Use user.reload to retrieve the new value.
