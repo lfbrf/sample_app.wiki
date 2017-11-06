@@ -38,7 +38,7 @@
        >> micropostblank.errors.full_messages
        => ["User must exist", "User can't be blank", "Content can't be blank"]
        >>   
-## 2: At the console, instantiate a second micropost with no user id and content that’s too long. Is it valid? What are the full error messages?
+## 2) At the console, instantiate a second micropost with no user id and content that’s too long. Is it valid? What are the full error messages?
 ### A: Its is not valid and show the error:  
        >> longcontent = Micropost.new(content:  
        "more tahn 140 chars...")
@@ -50,5 +50,36 @@
         >> longcontent.errors.full_messages
        => ["User must exist", "User can't be blank", "Content is too long (maximum is 140 characters)"]
        >> 
+# 13.1.3
+## 1) Set user to the first user in the database. What happens when you execute the command micropost = user.microposts.create(content: "Lorem ipsum")?  
+### A: Insert the micropost
+          >> micropost = user.microposts.create(content: "Lorem ipsum")
+          (0.1ms)  begin transaction
+          SQL (1.7ms)  INSERT INTO "microposts" ("content", "user_id", "created_at", "updated_at") VALUES (?, ?, 
+          ?, ?)  [["content", "Lorem ipsum"], ["user_id", 1], ["created_at", "2017-11-06 01:29:02.858757"], 
+          ["updated_at", "2017-11-06 01:29:02.858757"]]
+          (206.7ms)  commit transaction
+          => #<Micropost id: 2, content: "Lorem ipsum", user_id: 1, created_at: "2017-11-06 01:29:02", 
+          updated_at: "2017-11-06 01:29:02">  
+## 2) The previous exercise should have created a micropost in the database. Confirm this by running user.microposts.find(micropost.id). What if you write micropost instead of micropost.id?  
+### A: 
+           >> user.microposts.find(micropost.id)
+           Micropost Load (0.8ms)  SELECT  "microposts".* FROM "microposts" WHERE "microposts"."user_id" = ? AND 
+           "microposts"."id" = ? LIMIT ?  [["user_id", 1], ["id", 2], ["LIMIT", 1]]
+           => #<Micropost id: 2, content: "Lorem ipsum", user_id: 1, created_at: "2017-11-06 01:29:02", 
+           updated_at: "2017-11-06 01:29:02">
+           >> user.microposts.find(micropost)
+           ArgumentError: You are passing an instance of ActiveRecord::Base to `find`. Please pass the id of the 
+           object by calling `.id`.
+	   from (irb):6  
+## 3) What is the value of user == micropost.user? How about user.microposts.first == micropost?
+### A: True and false respective
+           >> user == micropost.user
+           => true
+           >> user.microposts.first == micropost
+            Micropost Load (0.5ms)  SELECT  "microposts".* FROM "microposts" WHERE "microposts"."user_id" = ? 
+           ORDER BY "microposts"."id" ASC LIMIT ?  [["user_id", 1], ["LIMIT", 1]]
+           => false
 
 
+ 
