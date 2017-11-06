@@ -80,6 +80,27 @@
             Micropost Load (0.5ms)  SELECT  "microposts".* FROM "microposts" WHERE "microposts"."user_id" = ? 
            ORDER BY "microposts"."id" ASC LIMIT ?  [["user_id", 1], ["LIMIT", 1]]
            => false
-
-
+# 13.1.4  
+## 1) How does the value of Micropost.first.created_at compare to Micropost.last.created_at?
+ ### A: As we can see, the first at are most recently then last.
+           >> Micropost.first.created_at
+           Micropost Load (2.4ms)  SELECT  "microposts".* FROM "microposts" ORDER BY "microposts"."created_at" 
+           DESC LIMIT ?  [["LIMIT", 1]]
+           => Mon, 06 Nov 2017 01:29:02 UTC +00:00
+           >> Micropost.last.created_at
+           Micropost Load (0.9ms)  SELECT  "microposts".* FROM "microposts" ORDER BY "microposts"."created_at" 
+           ASC LIMIT ?  [["LIMIT", 1]]
+           => Mon, 06 Nov 2017 00:37:05 UTC +00:00
+  
+## 2) What are the SQL queries for Micropost.first and Micropost.last? Hint: They are printed out by the console.
+           >> Micropost.first.created_at
+           Micropost Load (2.4ms)  SELECT  "microposts".* FROM "microposts" ORDER BY "microposts"."created_at" 
+           DESC LIMIT ?  [["LIMIT", 1]]
+           => Mon, 06 Nov 2017 01:29:02 UTC +00:00
+           >> Micropost.last.created_at
+           Micropost Load (0.9ms)  SELECT  "microposts".* FROM "microposts" ORDER BY "microposts"."created_at" 
+           ASC LIMIT ?  [["LIMIT", 1]]
+           => Mon, 06 Nov 2017 00:37:05 UTC +00:00
+## 3) Let user be the first user in the database. What is the id of its first micropost? Destroy the first user in the database using the destroy method, then confirm using Micropost.find that the user’s first micropost was also destroyed.
+           
  
