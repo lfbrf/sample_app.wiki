@@ -39,10 +39,9 @@
        => ["User must exist", "User can't be blank", "Content can't be blank"]
        >>   
 ## A: At the console, instantiate a second micropost with no user id and content that’s too long. Is it valid? What are the full error messages?
-### A: Its is not valid and show the error:
+### A: Its is not valid and show the error:  
        >> longcontent = Micropost.new(content:  
-  
-  "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa")
+       "more tahn 140 chars...")
        => #<Micropost id: nil, content: "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa...", user_id: nil, 
        created_at: nil, updated_at: nil>
        >> longcontent.valid?
