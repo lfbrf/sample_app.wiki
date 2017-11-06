@@ -102,7 +102,7 @@
            ASC LIMIT ?  [["LIMIT", 1]]
            => Mon, 06 Nov 2017 00:37:05 UTC +00:00
 ## 3) Let user be the first user in the database. What is the id of its first micropost? Destroy the first user in the database using the destroy method, then confirm using Micropost.find that the user’s first micropost was also destroyed.
-A:    
+### A:     
          >> user = User.new(id:"1")
          => #<User id: 1, name: nil, email: nil, created_at: nil, updated_at: nil, password_digest: nil, 
         remember_digest: nil, admin: false, activation_digest: nil, activated: false, activated_at: nil, 
