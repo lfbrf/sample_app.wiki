@@ -38,7 +38,7 @@
        >> micropostblank.errors.full_messages
        => ["User must exist", "User can't be blank", "Content can't be blank"]
        >>   
-## A: At the console, instantiate a second micropost with no user id and content that’s too long. Is it valid? What are the full error messages?
+## 2: At the console, instantiate a second micropost with no user id and content that’s too long. Is it valid? What are the full error messages?
 ### A: Its is not valid and show the error:  
        >> longcontent = Micropost.new(content:  
        "more tahn 140 chars...")
@@ -47,8 +47,6 @@
        >> longcontent.valid?
        => false
        >> longcontent.errors_full_messages
-       NoMethodError: undefined method `errors_full_messages' for #<Micropost:0x0000000644ee58>
-	from (irb):12
         >> longcontent.errors.full_messages
        => ["User must exist", "User can't be blank", "Content is too long (maximum is 140 characters)"]
        >> 
