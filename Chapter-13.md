@@ -102,5 +102,49 @@
            ASC LIMIT ?  [["LIMIT", 1]]
            => Mon, 06 Nov 2017 00:37:05 UTC +00:00
 ## 3) Let user be the first user in the database. What is the id of its first micropost? Destroy the first user in the database using the destroy method, then confirm using Micropost.find that the user’s first micropost was also destroyed.
+A:    
+         >> user = User.new(id:"1")
+         => #<User id: 1, name: nil, email: nil, created_at: nil, updated_at: nil, password_digest: nil, 
+        remember_digest: nil, admin: false, activation_digest: nil, activated: false, activated_at: nil, 
+        reset_digest: nil, reset_sent_at: nil>
+        >> user.micropost.first
+       NoMethodError: undefined method `micropost' for #<User:0x0000000510be90>
+       Did you mean?  microposts
+        microposts=
+	from (irb):2
+       >> user.microposts.first
+       Micropost Load (0.4ms)  SELECT "microposts".* FROM "microposts" WHERE "microposts"."user_id" = ? ORDER BY 
+       "microposts"."created_at" DESC  [["user_id", 1]]
+        => #<Micropost id: 1, content: "Lorem ipsum", user_id: 1, created_at: "2017-11-06 00:37:05", updated_at: 
+        "2017-11-06 00:37:05">
+        >> user.microposts.find(1)
+         Micropost Load (0.7ms)  SELECT  "microposts".* FROM "microposts" WHERE "microposts"."user_id" = ? AND 
+         "microposts"."id" = ? ORDER BY "microposts"."created_at" DESC LIMIT ?  [["user_id", 1], ["id", 1], 
+        ["LIMIT", 1]]
+        => #<Micropost id: 1, content: "Lorem ipsum", user_id: 1, created_at: "2017-11-06 00:37:05", updated_at: 
+        "2017-11-06 00:37:05">
+        >> user.microposts.destroy
+        => nil
+        >> user.microposts.find(1)
+        Micropost Load (0.4ms)  SELECT  "microposts".* FROM "microposts" WHERE "microposts"."user_id" = ? AND 
+        "microposts"."id" = ? ORDER BY "microposts"."created_at" DESC LIMIT ?  [["user_id", 1], ["id", 1], 
+        ["LIMIT", 1]]
+         => #<Micropost id: 1, content: "Lorem ipsum", user_id: 1, created_at: "2017-11-06 00:37:05", 
+        updated_at: "2017-11-06 00:37:05">
+        >> user.microposts.destroy(1)
+         Micropost Load (0.4ms)  SELECT  "microposts".* FROM "microposts" WHERE "microposts"."user_id" = ? AND 
+        "microposts"."id" = ? ORDER BY "microposts"."created_at" DESC LIMIT ?  [["user_id", 1], ["id", 1], 
+         ["LIMIT", 1]]
+         (0.2ms)  begin transaction
+         SQL (0.6ms)  DELETE FROM "microposts" WHERE "microposts"."id" = ?  [["id", 1]]
+         (76.7ms)  commit transaction
+          => [#<Micropost id: 1, content: "Lorem ipsum", user_id: 1, created_at: "2017-11-06 00:37:05", 
+         updated_at: "2017-11-06 00:37:05">]
+        >> user.microposts.find(1)
+         Micropost Load (0.3ms)  SELECT  "microposts".* FROM "microposts" WHERE "microposts"."user_id" = ? AND 
+         "microposts"."id" = ? ORDER BY "microposts"."created_at" DESC LIMIT ?  [["user_id", 1], ["id", 1], 
+         ["LIMIT", 1]]
+         ActiveRecord::RecordNotFound: Couldn't find Micropost with 'id'=1 [WHERE "microposts"."user_id" = ?]
+	 from (irb):8
            
  
