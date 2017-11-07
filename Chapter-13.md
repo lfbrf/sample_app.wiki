@@ -187,4 +187,19 @@ A: It`s easy to use..
 ## 2) Update Listing 13.28 to test that will_paginate appears only once. Hint: Refer to Table 5.2.
 
 
+# 13.3.1  
+## 1) Why is it a bad idea to leave a copy of logged_in_user in the Users controller?
+### A: Isn`t necessary repeat this copy of code.
+
+
+13.3.2
+## 1) Refactor the Home page to use separate partials for the two branches of the if-else statement.
+        <% if logged_in? %>
+          <section class="micropost_form">
+          <%= render 'shared/micropost_form' %>
+        </section>
+        <% else %>
+         <section class="user_info">
+          <%= render 'shared/user_info' %>
+         </section>
  
