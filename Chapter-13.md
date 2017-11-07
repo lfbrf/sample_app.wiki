@@ -147,4 +147,36 @@
          ActiveRecord::RecordNotFound: Couldn't find Micropost with 'id'=1 [WHERE "microposts"."user_id" = ?]
 	 from (irb):8
            
+# 13.2.1
+## 1) As mentioned briefly in Section 7.3.3, helper methods like time_ago_in_words are available in the Rails console via the helper object. Using helper, apply time_ago_in_words to 3.weeks.ago and 6.months.ago.  
+### A: The time display normaly in console:
+            >> helper.time_ago_in_words(3.weeks.ago)
+            => "21 days"
+            >> helper.time_ago_in_words(6.months.ago)
+            => "6 months"
+## 2) What is the result of helper.time_ago_in_words(1.year.ago)?  
+### A: About one year.
+           >> helper.time_ago_in_words(1.year.ago)
+           => "about 1 year"
+### 3) What is the Ruby class for a page of microposts? Hint: Use the code in Listing 13.23 as your model, and call the class method on paginate with the argument page: nil.
+
+
+# 13.2.2
+
+## 1) See if you can guess the result of running (1..10).to_a.take(6). Check at the console to see if your guess is right.
+### A: Ok
+           >> (1..10).to_a.take(6)
+           => [1, 2, 3, 4, 5, 6]  
+## 2) Is the to_a method in the previous exercise necessary?
+### A: No works fine witout it.
+## 3) Faker has a huge number of occasionally amusing applications. By consulting the Faker documentation, learn how to print out a fake university name, a fake phone number, a fake Hipster Ipsum sentence, and a fake Chuck Norris fact.
+A: It`s eady to use..
+          >> Faker::University.name
+          => "Northern Skiles University"
+          >> Faker::PhoneNumber.phone_number
+          => "764.292.0560"
+          >> Faker::Hipster.sentence
+          => "Lumbersexual quinoa mumblecore church-key try-hard viral."
+
+
  
