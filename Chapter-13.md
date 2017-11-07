@@ -159,7 +159,7 @@
            >> helper.time_ago_in_words(1.year.ago)
            => "about 1 year"
 ### 3) What is the Ruby class for a page of microposts? Hint: Use the code in Listing 13.23 as your model, and call the class method on paginate with the argument page: nil.
-
+### A: The class is ActiveRecord AssociationRelation 
 
 # 13.2.2
 
@@ -170,13 +170,21 @@
 ## 2) Is the to_a method in the previous exercise necessary?
 ### A: No works fine witout it.
 ## 3) Faker has a huge number of occasionally amusing applications. By consulting the Faker documentation, learn how to print out a fake university name, a fake phone number, a fake Hipster Ipsum sentence, and a fake Chuck Norris fact.
-A: It`s eady to use..
-          >> Faker::University.name
-          => "Northern Skiles University"
-          >> Faker::PhoneNumber.phone_number
-          => "764.292.0560"
-          >> Faker::Hipster.sentence
-          => "Lumbersexual quinoa mumblecore church-key try-hard viral."
+A: It`s easy to use..  
+           >> Faker::University.name
+           => "Northern Skiles University"
+           >> Faker::PhoneNumber.phone_number
+           => "764.292.0560"
+           >> Faker::Hipster.sentence
+           => "Lumbersexual quinoa mumblecore church-key try-hard viral."
+
+# 13.2.3
+  
+## 1) Comment out the application code needed to change the two ’h1’ lines in Listing 13.28 from green to red.
+  A: Yes, the test go red if i coment this two lines in show view:
+             <%= gravatar_for @user %>
+             <%= @user.name %>
+## 2) Update Listing 13.28 to test that will_paginate appears only once. Hint: Refer to Table 5.2.
 
 
  
