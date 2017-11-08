@@ -264,4 +264,6 @@ What happens if you try uploading a file with an invalid extension?
 Upload a large image and confirm directly that the resizing is working. Does the resizing work even if the image isn’t square?
 ### A: Yes work fine.
 
- 
+# 13.4.5
+Upload a large image and confirm directly that the resizing is working in production. Does the resizing work even if the image isn’t square?
+### A: I have problems with my credit card and can`t make my account at aws.
