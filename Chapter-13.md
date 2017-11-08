@@ -194,6 +194,7 @@ A: It`s easy to use..
 
 13.3.2
 ## 1) Refactor the Home page to use separate partials for the two branches of the if-else statement.
+### A:
         <% if logged_in? %>
           <section class="micropost_form">
           <%= render 'shared/micropost_form' %>
@@ -202,4 +203,65 @@ A: It`s easy to use..
          <section class="user_info">
           <%= render 'shared/user_info' %>
          </section>
+
+# 13.3.3
+## 1) Use the newly created micropost UI to create the first real micropost. What are the contents of the INSERT command in the server log?
+### A: This is the log.
+              SQL (5.6ms)  INSERT INTO "microposts" ("content", "user_id", "created_at", "updated_at") VALUES 
+              (?, ?, ?, ?)  [["content", "sdsfg"], ["user_id", 1], ["created_at", "2017-11-07 23:44:16.902562"], 
+              ["updated_at", "2017-11-07 23:44:16.902562"]]
+              (111.4ms)  commit transaction
+
+## 2) In the console, set user to the first user in the database. Confirm that the values of by Micropost.where("user_id = ?", user.id), user.microposts, and user.feed are all the same. Hint: It’s probably easiest to compare directly using ==.
+### A: Works fine
+              >> user = User.first
+              User Load (0.4ms)  SELECT  "users".* FROM "users" ORDER BY "users"."id" ASC LIMIT ?  [["LIMIT", 
+              1]]
+              => #<User id: 1, name: "Example User", email: "luiz@railstutorial.org", created_at: "2017-11-07 
+              23:28:46", updated_at: "2017-11-07 23:28:46", password_digest: 
+              "$2a$10$898TVQFxEhGKT/w1NU/YgucuNXZVFXqC.8GjvFutGaD...", remember_digest: nil, admin: true, 
+              activation_digest: "$2a$10$fWk3Y7Tc0bGxUztC/rYy0eLf1oWdAuA26k7tf7KYcLc...", activated: true, 
+              activated_at: "2017-11-07 23:28:46", reset_digest: nil, reset_sent_at: nil>
+              >> Micropost.where("user_id = ?", user.id) == user.feed
+              => true
+              >> Micropost.where("user_id = ?", user.id) == user.microposts
+             Micropost Load (0.6ms)  SELECT "microposts".* FROM "microposts" WHERE "microposts"."user_id" = ? 
+             ORDER BY "microposts"."created_at" DESC  [["user_id", 1]]
+              Micropost Load (0.6ms)  SELECT "microposts".* FROM "microposts" WHERE (user_id = 1) ORDER BY 
+             "microposts"."created_at" DESC
+              => true
+              >> user.feed == user.microposts
+              Micropost Load (1.4ms)  SELECT "microposts".* FROM "microposts" WHERE (user_id = 1) ORDER BY 
+              "microposts"."created_at" DESC
+              => true
+
+# 13.3.4
+
+## 1) Create a new micropost and then delete it. What are the contents of the DELETE command in the server log?
+### A: This was the log:
+             User Load (0.5ms)  SELECT  "users".* FROM "users" WHERE "users"."id" = ? LIMIT ?  [["id", 1], 
+             ["LIMIT", 1]]
+             Micropost Load (0.5ms)  SELECT  "microposts".* FROM "microposts" WHERE "microposts"."user_id" = ? 
+             AND "microposts"."id" = ? ORDER BY "microposts"."created_at" DESC LIMIT ?  [["user_id", 1], ["id", 
+            305], ["LIMIT", 1]]
+            (0.1ms)  begin transaction
+            SQL (3.7ms)  DELETE FROM "microposts" WHERE "microposts"."id" = ?  [["id", 305]]
+## 2) Confirm directly in the browser that the line redirect_to request.referrer || root_url can be replaced with the line redirect_back(fallback_location: root_url). (This method was added in Rails 5.)
+### A: Yes, the succes message is flashed. 
+
+# 13.3.5
+## 1) For each of the four scenarios indicated by comments in Listing 13.55 (starting with “Invalid submission”), comment out application code to get the corresponding test to red, then uncomment to get back to green.
+### A: Worked well, if commented test go red.
+## 2) Add tests for the sidebar micropost count (including proper pluralization). Listing 13.57 will help get you started.
+### A: Ok, i added @user.microposts.count and 1 micropost respective and it works.
+# 13.4.3 
+## 1) What happens if you try uploading an image bigger than 5 megabytes?
+### A: Shows an alert that can`t update files under 5mb. 
+What happens if you try uploading a file with an invalid extension? 
+### A: Valid with a flash message
+
+# 13.4.4
+Upload a large image and confirm directly that the resizing is working. Does the resizing work even if the image isn’t square?
+### A: Yes work fine.
+
  
